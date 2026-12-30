@@ -1,0 +1,21 @@
+name: Fix release asset filename
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix-release-asset.yml
+
+permissions:
+  contents: write
+
+jobs:
+  rename-asset:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Restore the Chinese asset filename
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method PATCH \
+            repos/Tokisaki-Kurumi-sanjyou/KurumiProject/releases/assets/973204452 \
+            -f 'name=油矿学园-Windows-便携版.zip'
