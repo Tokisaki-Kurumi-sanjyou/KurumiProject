@@ -1,0 +1,23 @@
+[
+  {
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "duration": 0
+  },
+  {
+    "position": {
+      "x": 0,
+      "y": 25
+    },
+    "duration": 300
+  },
+  {
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "duration": 200
+  }
+]

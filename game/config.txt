@@ -1,0 +1,15 @@
+Game_name:油矿学园;
+Game_key:5cc9ddde7b9e8844;
+Title_img:mainmenu6.gif;
+Title_bgm:titlebgm.mp3;
+Textbox_theme:imss;
+Game_Logo:;
+Description:;
+Enable_Appreciation:true;
+Package_name:油矿学园;
+Enable_flowchart:true;
+Flowchart_Hide_Until_Unlocked:true;
+Flowchart_Locked_Node_Visibility:none;
+Startup_media:startup.json;
+Game_icon:icons/favicon.ico;
+Show_panic:false;

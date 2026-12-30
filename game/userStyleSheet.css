@@ -1,0 +1,151 @@
+@import url("./ui-buttons.css");
+
+.TextBox_miniAvatarContainer {
+  left: 64px !important;
+}
+
+/* 章节角标：藏青 / 金色，进入后显示约 2 秒再以扫光、裁切与虚化退场 */
+.WG_ChapterBadge {
+  position: absolute;
+  top: 40px;
+  left: 34px;
+  z-index: 12;
+  display: none;
+  align-items: center;
+  gap: 18px;
+  min-height: 148px;
+  padding: 14px 36px 14px 16px;
+  border: 3px solid #0c2a4f;
+  border-radius: 28px;
+  background: linear-gradient(118deg, #ffe27b 0%, #ffd248 48%, #efb52d 100%);
+  box-shadow: 0 10px 24px rgba(4, 16, 31, 0.28), inset 0 2px 0 rgba(255, 250, 232, 0.55);
+  color: #0c2a4f;
+  font-family: "WebgalUI", "资源圆体", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size: clamp(34px, 3.2vw, 48px);
+  font-weight: 800;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+  opacity: 0;
+  transform: translate3d(0, -6px, 0);
+  isolation: isolate;
+}
+
+.WG_ChapterBadge::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -55%;
+  width: 42%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.58), transparent);
+  transform: skewX(-18deg);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.WG_ChapterBadge.is-visible {
+  display: flex;
+  animation: WG_ChapterBadgeIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.WG_ChapterBadge.is-visible::after {
+  animation: WG_ChapterBadgeShine 1.15s ease 0.12s both;
+}
+
+.WG_ChapterBadge.is-leaving {
+  display: flex;
+  animation: WG_ChapterBadgeOut 0.85s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.WG_ChapterBadge.is-leaving::after {
+  animation: WG_ChapterBadgeShine 0.7s ease both;
+}
+
+.WG_ChapterBadgeText {
+  position: relative;
+  z-index: 1;
+  display: block;
+  padding: 1px 2px 0 0;
+}
+
+.WG_ChapterBadgeIcon {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  width: 84px;
+  height: 84px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #0c2a4f;
+  color: #ffd34a;
+  box-shadow: inset 0 0 0 3px rgba(255, 244, 197, 0.22), 0 2px 6px rgba(4, 16, 31, 0.25);
+}
+
+.WG_ChapterBadgeIcon svg {
+  width: 48px;
+  height: 48px;
+}
+
+@keyframes WG_ChapterBadgeIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(-30px, -12px, 0) scale(0.94);
+    filter: blur(3px);
+  }
+  55% {
+    opacity: 1;
+    transform: translate3d(4px, 1px, 0) scale(1.015);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes WG_ChapterBadgeShine {
+  0% {
+    left: -55%;
+    opacity: 0;
+  }
+  18% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 0.8;
+  }
+  100% {
+    left: 120%;
+    opacity: 0;
+  }
+}
+
+@keyframes WG_ChapterBadgeOut {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: blur(0);
+    clip-path: inset(0 0 0 0 round 28px);
+  }
+  28% {
+    opacity: 1;
+    transform: translate3d(0, -3px, 0) scale(1.025);
+    filter: blur(0);
+    clip-path: inset(0 0 0 0 round 28px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-34px, -18px, 0) scale(0.9);
+    filter: blur(6px);
+    clip-path: inset(0 0 0 100% round 28px);
+  }
+}

@@ -1,0 +1,5 @@
+;这是一个测试文本，用来实验各种功能！！
+changeFigure:jqm01.png -duration=0 -next;
+changeBg:classroomsunset.jpg -next;
+setAnimation:bgfallingdown -target=bg-main -next;
+unlockCg: -name=啊达瓦 -next;

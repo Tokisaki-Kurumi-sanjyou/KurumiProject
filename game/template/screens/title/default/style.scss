@@ -1,0 +1,305 @@
+.Title_main {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 2560px;
+  height: 1440px;
+  z-index: 13;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.Title_buttonList {
+  font-family: "资源圆体", serif;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  min-width: 640px;
+  height: 1440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 120px;
+  transition: background 0.75s;
+  box-sizing: border-box;
+}
+
+.Title_button {
+  flex: 0 1 auto;
+  text-align: left;
+  cursor: pointer;
+  padding: 17.92px 0px;
+  margin: 18px 0px;
+  transition: transform 0.22s ease, opacity 0.22s ease;
+  background: transparent;
+  backdrop-filter: none;
+  border: 0px solid transparent;
+  border-radius: 0px;
+  transform: none;
+  overflow: visible;
+}
+
+.Title_button:hover {
+  transform: translate3d(0px, -3px, 0px) scale(1.01);
+  padding: 17.92px 0px;
+  filter: drop-shadow(0px 6px 8px rgba(6, 10, 18, 0.06)) drop-shadow(0px 3px 4px rgba(6, 10, 18, 0.04));
+}
+
+.Title_button:disabled,
+.Title_button.Title_button_disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.Title_button:disabled:hover,
+.Title_button.Title_button_disabled:hover {
+  transform: none;
+  filter: none;
+  padding: 17.92px 0px;
+}
+
+.Title_button_text {
+  display: block;
+  padding: 0.08em 0.55em 0.12em 0.35em;
+  font-size: 51.2px;
+  font-weight: bold;
+  font-family: "资源圆体", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: #ffffff;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.09em rgba(12, 20, 32, 0.7);
+  text-shadow:
+    0px 2px 6px rgba(7, 12, 20, 0.15),
+    0px 1px 2px rgba(7, 12, 20, 0.1);
+}
+
+/* ---------------------------------------------------------------------------
+   Title menu — floating over the artwork, transparent buttons, gold outlines
+   --------------------------------------------------------------------------- */
+
+.Title_main {
+  overflow: hidden;
+}
+
+.Title_buttonList {
+  position: absolute;
+  left: 92px;
+  top: 50%;
+  z-index: 2;
+  width: 780px;
+  min-width: 0;
+  height: auto;
+  padding: 0 0 0 58px;
+  margin: 0;
+  box-sizing: border-box;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 36px;
+  background: none;
+  border: 0;
+  border-left: 0;
+  border-radius: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  font-family: "资源圆体", "Microsoft YaHei", "PingFang SC", sans-serif;
+  transition: none;
+}
+
+.Title_buttonList::before {
+  content: "◆  MAIN MENU";
+  display: block;
+  width: 100%;
+  padding: 0 0 18px 2px;
+  margin-bottom: 2px;
+  color: #ffe28a;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.34em;
+  line-height: 1;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.04em rgba(4, 20, 38, 1);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+  box-sizing: border-box;
+}
+
+.Title_button {
+  position: relative;
+  flex: 0 0 auto;
+  display: block;
+  width: 100%;
+  min-height: 88px;
+  margin: 0;
+  padding: 6px 44px 6px 0;
+  box-sizing: border-box;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  border-radius: 14px;
+  color: #fff8e9;
+  text-align: left;
+  cursor: pointer;
+  filter: none;
+  transform: none;
+  transition:
+    transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+    opacity 0.28s ease;
+}
+
+.Title_button_inner {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  width: 100%;
+}
+
+.Title_button_icon {
+  flex: none;
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffd86f;
+  filter: drop-shadow(0 0 1px #0b203b) drop-shadow(0 0 3px #0b203b) drop-shadow(0 3px 6px rgba(0, 0, 0, 0.8));
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.Title_button_copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.Title_button_text {
+  display: block;
+  padding: 0;
+  color: #fff8e9;
+  font-family: "资源圆体", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.05;
+  white-space: nowrap;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.085em rgba(4, 20, 38, 1);
+  text-shadow: 0 3px 4px rgba(0, 0, 0, 0.85), 0 0 12px rgba(0, 0, 0, 0.5);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.Title_button_sub {
+  display: block;
+  color: #ffd86f;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  line-height: 1;
+  white-space: nowrap;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.06em rgba(4, 20, 38, 1);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.95);
+  transition: color 0.3s ease;
+}
+
+.Title_button::after {
+  content: "›";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%) translateX(-10px);
+  opacity: 0;
+  color: #ffe28a;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.Title_button:hover {
+  transform: translateX(12px);
+  padding: 6px 44px 6px 0;
+  background: transparent;
+  box-shadow: none;
+  filter: none;
+}
+
+.Title_button:hover::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+.Title_button:hover .Title_button_icon {
+  color: #fff1b8;
+  filter: drop-shadow(0 0 1px #0b203b) drop-shadow(0 0 3px #0b203b) drop-shadow(0 0 18px rgba(255, 188, 44, 0.86));
+  transform: scale(1.08) rotate(-5deg);
+}
+
+.Title_button:hover .Title_button_text {
+  color: #ffe2a0;
+  text-shadow: 0 3px 4px rgba(0, 0, 0, 0.85), 0 0 14px rgba(0, 0, 0, 0.5);
+}
+
+.Title_button:hover .Title_button_sub {
+  color: #fff2c2;
+}
+
+.Title_button:disabled,
+.Title_button.Title_button_disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+.Title_button:disabled:hover,
+.Title_button.Title_button_disabled:hover {
+  transform: none;
+  padding: 6px 44px 6px 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.Title_button:disabled:hover::after,
+.Title_button.Title_button_disabled:hover::after {
+  opacity: 0;
+}
+
+.Title_button:disabled:hover .Title_button_icon,
+.Title_button.Title_button_disabled:hover .Title_button_icon {
+  color: #ffd86f;
+  filter: drop-shadow(0 0 1px #0b203b) drop-shadow(0 0 3px #0b203b) drop-shadow(0 3px 6px rgba(0, 0, 0, 0.8));
+  transform: none;
+}
+
+.Title_button:disabled:hover .Title_button_text,
+.Title_button.Title_button_disabled:hover .Title_button_text {
+  color: #fff8e9;
+  text-shadow: 0 3px 4px rgba(0, 0, 0, 0.85), 0 0 12px rgba(0, 0, 0, 0.5);
+}
+
+.Title_button:disabled:hover .Title_button_sub,
+.Title_button.Title_button_disabled:hover .Title_button_sub {
+  color: #ffd86f;
+}
+
+.Title_button:focus-visible {
+  outline: 3px solid #ffe08a;
+  outline-offset: 6px;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "WebGAL Flowchart · Yuzu · 油矿学园",
+  "webgal-version": "4.7.1",
+  "uiMode": "custom",
+  "screens": {
+    "title": "default",
+    "textbox": "default",
+    "choose": "default",
+    "save": "grid-2x5",
+    "load": "grid-2x5",
+    "options": "tabbed-classic",
+    "flowchart": "yuzu",
+    "menuPanel": "yuzu",
+    "backlog": "default",
+    "extra": "split-tabs",
+    "bottomControlPanel": "default",
+    "globalDialog": "default"
+  }
+}

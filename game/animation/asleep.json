@@ -1,0 +1,84 @@
+[
+  {
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "blur": 0,
+    "scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "duration": 0
+  },
+  {
+    "brightness": 0.8,
+    "contrast": 0.95,
+    "blur": 3,
+    "scale": {
+      "x": 0.95,
+      "y": 0.95
+    },
+    "duration": 800
+  },
+  {
+    "brightness": 0.6,
+    "contrast": 0.85,
+    "blur": 8,
+    "scale": {
+      "x": 0.85,
+      "y": 0.85
+    },
+    "duration": 1000
+  },
+  {
+    "brightness": 0.4,
+    "contrast": 0.75,
+    "blur": 15,
+    "scale": {
+      "x": 0.7,
+      "y": 0.7
+    },
+    "gamma": 0.6,
+    "duration": 1200
+  },
+  {
+    "brightness": 0.2,
+    "contrast": 0.65,
+    "blur": 25,
+    "scale": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "gamma": 0.4,
+    "duration": 1400
+  },
+  {
+    "brightness": 0.1,
+    "contrast": 0.5,
+    "blur": 40,
+    "scale": {
+      "x": 0.3,
+      "y": 0.3
+    },
+    "gamma": 0.2,
+    "duration": 1600
+  },
+  {
+    "brightness": 0.05,
+    "contrast": 0.3,
+    "blur": 50,
+    "scale": {
+      "x": 0.1,
+      "y": 0.1
+    },
+    "gamma": 0.1,
+    "duration": 1800
+  },
+  {
+    "brightness": 0,
+    "scale": {
+      "x": 0,
+      "y": 0
+    },
+    "duration": 0
+  }
+]

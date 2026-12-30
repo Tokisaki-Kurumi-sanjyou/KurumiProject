@@ -1,0 +1,16 @@
+;zmr低好感度选项
+miniAvatar:jqm02.png -next;
+江浅墨:哇，大家的甜品看起来都好好吃！！！;
+miniAvatar:zmr02.png -next;
+张梦柔:是呢，但是我的蛋糕貌似有些不够，还是再点一份吧...;
+miniAvatar:xys01.png -next;
+霄云飒:提议...我们可以点一个大蛋糕然后每人切一块，这样大家都能吃到。;
+miniAvatar:none -next;
+:欸，这倒是个好主意...;
+:于是我们又点了一个大蛋糕，把它分成了四份。;
+:如此一来....;
+:大家都品尝到了美味的蛋糕，脸上洋溢着满足的微笑......;
+changeFigure:none -left -next;
+changeFigure:none -next;
+changeFigure:none -right -next;
+setTextbox:hide -next;

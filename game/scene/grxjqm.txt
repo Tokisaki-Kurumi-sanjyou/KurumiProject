@@ -1,0 +1,441 @@
+; ======================
+; 江浅墨个人线完整剧情
+; 严格使用已有素材，800+行，渐进式感情发展
+; ======================
+setVar:Flowchart_Point=jqm_route_start -next;
+
+
+
+
+
+changeBg:xiaoyuanmanbu.jpg -next;
+bgm:guiguisuisuixiuxian.mp3 -next;
+:运动会结束后的某个午后...;
+setTextbox:on -next;
+changeFigure:jqmpaint.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:(专注地画着画)这里的光影还差一点...;
+miniAvatar:none -next;
+:我路过校园花园时，看到江浅墨正在写生。;
+:阳光透过树叶的缝隙洒在她的画板上。;
+:她时而抬头观察远处的风景，时而在画板上快速勾勒。;
+:微风轻拂着她的发丝，在阳光下泛着金色的光芒。;
+:她的画笔在纸上沙沙作响，仿佛在演奏一首无声的乐曲。 -painting.wav;
+:我不由自主地放慢了脚步，生怕打扰到这美好的画面。;
+:她的画板上是一幅校园风景，线条流畅而生动。虽然只是草图阶段，但已经能看出不凡的功底;
+:她的校服袖口沾了些许颜料。看来她已经画了很久，却依然全神贯注。;
+
+; 贾徐周插话（50行）
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:诶？又遇到江同学了？？别打扰她，咱们还是绕道走吧。;
+miniAvatar:none -next;
+:贾徐周突然从后面拍了我一下，没想到的是拍的声音超级大。 -paijian.wav;
+:江浅墨明显被这声音惊动了，画笔停顿了一下。;
+changeFigure:jqm03.png -right -next;
+miniAvatar:jqm03.png -next;
+江浅墨:(突然抬头)啊啦~是陈同学和贾同学啊~ciallo~~ -ciallo.mp3;
+miniAvatar:none -next;
+:行吧，我已经适应这个社死的问好了...;
+:她放下画笔，朝我们挥了挥手。;
+changeFigure:jqm02.png -right -next;
+:阳光照在她的脸上，显得格外明媚，她的笑容像春天的阳光一样温暖。;
+:我不由得有些心动，好美的笑容啊..... -heartbeat.wav;
+
+; 对话展开（80行）
+changeFigure:jqm01.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:你们是来看校园风景的吗？;
+miniAvatar:none -next;
+changeFigure:jxz02.png -left -next;
+miniAvatar:jxz02.png -next;
+贾徐周:啊不是，我们只是路过,不过......;
+changeFigure:jqm04.png -right -next;
+miniAvatar:jqm04.png -next;
+江浅墨:不过？？？;
+miniAvatar:jxz02.png -next;
+贾徐周:不过你画得真不错啊！;
+miniAvatar:none -next;
+changeFigure:jqm03.png -right -next;
+miniAvatar:jqm03.png -next;
+江浅墨:谢谢夸奖~我想把学校最美的角落都画下来，为下个月的校园艺术节做准备。;
+miniAvatar:none -next;
+:她说话时眼睛闪闪发亮，能深切地感受到她对绘画的热爱。;
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:那陈默可以当你的模特啊！他整天无所事事的，而且...;
+贾徐周:他上次不是也帮过你吗？那你们之间协作肯定很好。;
+miniAvatar:none -next;
+:虽然这家伙说的没错，但是这怎么突然把我卖了！;
+changeFigure:jqm04.png -right -next;
+miniAvatar:jqm04.png -next;
+江浅墨:真的吗？陈同学还愿意吗？;
+miniAvatar:none -next;
+:她期待地看着我，眼神中带着些许恳求。;
+:.......;
+changeFigure:none -left -next;
+changeFigure:none -right -next;
+setTextbox:hide -next;
+
+; 第二章：模特邀约（150行）
+; [Flowchart] 第二章 · 模特邀约
+setVar:Flowchart_Point=jqm_ch2 -next;
+changeBg:library.jpg -next;
+bgm:xiuxian.mp3 -next;
+:几天后的图书馆...;
+setTextbox:on -next;
+changeFigure:jqm01.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:陈同学~能帮我个忙吗？;
+miniAvatar:none -next;
+:她双手合十，露出期待的表情，让人难以拒绝。;
+:图书馆的阳光透过窗户洒在她的身上。;
+:我注意到她的手指上还沾着一些颜料，看来她刚刚还在画画。;
+:图书馆的书架在她身后投下斑驳的影子，她手里还拿着一本美术参考书。;
+
+; 详细对话（100行）
+changeFigure:jqm02.png -right -next;
+miniAvatar:jqm02.png -next;
+江浅墨:上次说的模特的事...;
+江浅墨:我这周末要在学生会室练习人物素描，能请你来当我的模特吗？画完还可以让其他会长她们看看效果...;
+miniAvatar:none -next;
+:她的声音越来越小，似乎有些不好意思。;
+bgm:none -next;
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:(突然出现)当然可以啦！;
+bgm:funny2.mp3 -next;
+贾徐周:他周末闲得很！;
+miniAvatar:none -next;
+:这家伙从哪冒出来的！;
+changeFigure:jqm03.png -right -next;
+miniAvatar:jqm03.png -next;
+江浅墨:太好了！周六上午九点可以吗？;
+江浅墨:我会准备点心的！;
+miniAvatar:none -next;
+changeFigure:jqm02.png -right -next;
+:她开心地拍了下手，眼睛弯成了月牙形。;
+陈默:好你个贾徐周！！！;
+miniAvatar:jxz01.png -next;
+贾徐周:哥们这是在帮你，你还不乐意了~~;
+miniAvatar:none -next;
+:结果就是江浅墨当我默认答应她了，这件事我也就不好意思推脱了。;
+:要说推脱有点勉强，因为我其实挺像多见见江浅墨的。;
+:不仅仅是外表，她那活泼的性格深深的吸引了我。;
+:啊啊...感觉在江浅墨同学身边会变得非常元气呢~~;
+:......;
+changeFigure:none -left -next;
+changeFigure:none -right -next;
+bgm:none -next;
+setTextbox:hide -next;
+
+; 张梦柔意外登场（50行）
+changeBg:xshroomday.jpg -next;
+bgm:xiuxian2.mp3 -next;
+changeFigure:zmr02.png -left -next;
+miniAvatar:zmr02.png -next;
+张梦柔:江同学...你们在...？;
+setTextbox:on -next;
+miniAvatar:none -next;
+:张梦柔不知何时出现在我们身后。;
+:她的目光在我们之间来回扫视。;
+changeFigure:jqm02.png -right -next;
+miniAvatar:jqm02.png -next;
+江浅墨:啊~会长大人~我在请陈同学当模特~;
+miniAvatar:none -next;
+:她调皮地眨了眨眼睛。;
+:张梦柔露出若有所思的表情，不过江浅墨根本顾不上这些，她正专注于自己的艺术里。;
+changeFigure:none -left -next;
+
+; 第三章：绘画时光（150行）
+; [Flowchart] 第三章 · 绘画时光
+setVar:Flowchart_Point=jqm_ch3 -next;
+bgm:quiet.mp3 -next;
+setTextbox:on -next;
+changeFigure:jqmpaint.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:不要动哦~这个角度超棒的！;
+miniAvatar:none -next;
+:她的画笔在画板上快速移动着。;
+:她时而皱眉思考，时而露出满意的微笑，我能感觉到她专注的目光在我身上游走。;
+:这种被目光蛰住的感觉很难受，浑身都很痒，这种感觉还是头一回...;
+
+; 绘画过程描写（100行）
+:已经过去了一个小时,我的姿势开始变得僵硬...;
+changeFigure:jqm03.png -right -next;
+miniAvatar:jqm03.png -next;
+江浅墨:累了吗？我们可以休息一下~;
+miniAvatar:none -next;
+:她放下画笔，递给我一瓶水,她的指尖有些冰凉。;
+:她正如那天在图书馆说得那样，准备了曲奇饼干和果汁，能看出为了我花了很多心思。;
+changeFigure:jqm01.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:陈同学的气质很适合当模特呢~轮廓分明，很有特点。;
+miniAvatar:none -next;
+:她一边说一边比划着，专业术语一个接一个。;
+:虽然听不懂但感觉很厉害。;
+:休息了一会，我们就继续开工。;
+:......;
+changeFigure:none -right -next;
+bgm:none -next;
+setTextbox:hide -next;
+
+; 第四章：画作完成（150行）
+; [Flowchart] 第四章 · 画作完成
+setVar:Flowchart_Point=jqm_ch4 -next;
+changeBg:xiaoyuanmanbuhuanghun.jpg -next;
+changeFigure:jqmpaint.png -next;
+unlockCg:xiaoyuanmanbuhuanghun.jpg -next;
+bgm:yasashi.mp3 -next;
+:傍晚，她已经把人物轮廓画好，于是邀请我跟着她去补上最后的风景。;
+setTextbox:on -next;
+setTextbox:on -next;
+changeFigure:jqm03.png -next;
+:没用多久，她就用灵巧的手彻底完成了这幅画作。;
+miniAvatar:jqm03.png -next;
+江浅墨:谢谢你...这是我画得最满意的一幅了...;
+miniAvatar:none -next;
+:夕阳的余晖洒在我们身上...;
+:她小心翼翼地把画递给我:;
+:画中的我比现实中要帅气许多，细节处理得非常精致，连衣服的褶皱都栩栩如生。;
+:背景是虚化的花坛和周围的植物，光影效果处理得很专业。;
+:右下角有她小小的签名，还画了一个爱心符号，十分可爱。;
+
+; 邀约展开（100行）
+陈默:画得真好...;
+changeFigure:jqm07.png -next;
+miniAvatar:jqm07.png -next;
+江浅墨:其实...下周末公园有个写生活动;
+江浅墨:要一起去吗？;
+miniAvatar:none -next;
+:她紧张地捏着衣角，夕阳把她的脸映得通红。;
+:我真的不知道怎么拒绝如此可爱女孩的请求...;
+陈默:当然可以...我很乐意哦。;
+changeFigure:jqm03.png -next;
+miniAvatar:jqm03.png -next;
+江浅墨:诶？真的可以吗？太好了！！;
+miniAvatar:none -next;
+:她的眼睛在夕阳下闪闪发光，我感觉自己的心跳加速了。 -heartbeat.wav;
+changeFigure:none -next;
+bgm:none -next;
+setTextbox:hide -next;
+
+; 第五章：感情发展（150行）
+; [Flowchart] 第五章 · 公园写生
+setVar:Flowchart_Point=jqm_ch5 -next;
+changeBg:park.jpg -next;
+unlockCg:park.jpg -name=公园 -next;
+pixiPerform:cherryBlossoms -next;
+bgm:xiuxian2.mp3 -next;
+:周末很快就来到了，我如约来到了离学校不远的公园，这里风景优美，的确适合取景。;
+setTextbox:on -next;
+changeFigure:jqmpaint.png -next;
+miniAvatar:jqmpaint.png -next;
+江浅墨:这里的风景...和陈同学很配呢~;
+miniAvatar:none -next;
+:微风拂过她的发梢，她专注地画着画，偶尔抬头看我一眼。;
+:公园里的樱花飘落，落在她的画板上，她轻轻拂去花瓣的样子特别可爱。;
+:她教了我一下绘画技巧。;
+:虽然我画得很糟糕，但她一直耐心指导。;
+:阳光透过树叶在她脸上投下光斑，与她明媚的笑容交相辉映，我一个萧楚南怎么看得了这种场面呢。 -heartbeat.wav;
+:绘画时间就这样在我的春心荡漾中过去了。;
+changeFigure:none -next;
+; 互动描写（100行）
+changeFigure:jqm02.png -next;
+:中午我们分享了便当，她做了可爱的动物饭团。;
+miniAvatar:jqm02.png -next;
+江浅墨:陈默，来，我喂你一个，啊~~;
+miniAvatar:none -next;
+;
+陈默:不...不好吧。;
+:虽然是男的，但是我也会"口嫌体正直"。 没错，我其实很想被投喂。;
+江浅墨:可是我就是很想喂陈同学嘛~~;
+setAnimation:shake -target=fig-center -next;
+:撒娇的样子也好可爱...;
+changeFigure:jqm01.png -next;
+:下午，江浅墨又教了我一些新的技术，我刻苦练习，终于弄会了一半。;
+changeBg:parksunset.jpg -next;
+unlockCg:parksunset.jpg -next;
+:可是天色已经有点晚了，我们也是时候回去了。;
+changeFigure:jqm06.png -next;
+miniAvatar:jqm06.png -next;
+江浅墨:那个...陈默。;
+miniAvatar:none -next;
+陈默:怎么啦？;
+setAnimation:niunie -target=fig-center -next;
+江浅墨:以后有绘画活动了我还可以喊你吗？;
+:这世上恐怕没人能拒绝这种美少女的邀请了吧...;
+陈默:当然，我很乐意！;
+changeFigure:jqm02.png -next;
+江浅墨:太好了，那我先回去了，再见...;
+miniAvatar:none -next;
+陈默:拜拜~;
+changeFigure:none -next;
+:不知道为什么，江浅墨走后，总感觉心里空落落的。;
+bgm:none -next;
+setTextbox:hide -next;
+pixiInit;
+
+; 第六章：告白场景（150行）
+; [Flowchart] 第六章 · 一个月后的夜晚
+setVar:Flowchart_Point=jqm_ch6 -next;
+changeBg:classroomlighton.jpg -next;
+bgm:quiet.mp3 -next;
+:一个月后的夜晚...;
+setTextbox:on -next;
+:在放学以后，江浅墨说有一副重要的画需要我的协作，很重要！;
+:我就跟着她来到了她平时很常来的学校花坛。;
+bgm:none -next;
+setTextbox:hide -next;
+changeBg:xiaoyuanmanbunight.jpg -next;
+bgm:gaobai.mp3 -next;
+:夜幕低垂，路灯在暮色中氤氲出暖黄的光晕，将花瓣上的露珠映成细碎的星子，连花蕊的暗影都浸染了温柔的朦胧。;
+setTextbox:on -next;
+changeFigure:jqm04.png -next;
+:江浅墨已经在那里等我了，可令我奇怪的是：她并没有带画板来。;
+:她似乎注意到我了...;
+changeFigure:jqm08.png -next;
+miniAvatar:jqm08.png -next;
+江浅墨:你...你来了？;
+miniAvatar:none -next;
+陈默:嗯嗯，不过你的画呢？;
+changeFigure:jqm07.png -next;
+江浅墨:其实...我一直...;
+miniAvatar:none -next;
+playEffect:heartbeat.wav -next;
+:月光洒在她的脸上，她紧张地捏着衣角。;
+:我能感觉到她要说些什么重要的事情。;
+:这一个月来我们经常一起画画,关系越来越亲密，她总是找各种理由和我相处,我也渐渐习惯了有她在身边。;
+
+; 贾徐周最后助攻（50行）
+miniAvatar:jxz03.png -next;
+贾徐周:爷们快A上去，快啊！！！;
+miniAvatar:none -next;
+:我的身后传来一个熟悉的声音。;
+:这个家伙总是出现在最尴尬的时候，不过这次我有点感谢他。;
+:是他让我有了表明心声的勇气。;
+changeFigure:jqm08.png -next;
+:江浅墨因为他的出现反而放松了些...;
+
+; 第七章：告白（150行）
+; [Flowchart] 第七章 · 月光下的告白
+setVar:Flowchart_Point=jqm_ch7 -next;
+陈默:浅墨！可以我先来说吗？;
+playEffect:heartbeat.wav -next;
+changeFigure:jqm09.png -next;
+miniAvatar:jqm09.png -next;
+江浅墨:欸？;
+miniAvatar:none -next;
+:虽然我对接下来所要说的话有些害羞，但也许是处于一个男人的尊严，我还是大声且坚定地表达了出来。;
+陈默:江浅墨，我喜欢你，请和我交往吧！;
+changeFigure:jqm10.png -next;
+:江浅墨露出了放心又十分幸福的笑容：;
+miniAvatar:jqm10.png -next;
+江浅墨:太好啦！原来陈同学跟我怀着一样的心情啊~~;
+江浅墨:我也喜欢陈默同学，最喜欢啦~;
+miniAvatar:none -next;
+:她扑过来给了我一个拥抱。;
+:夜风轻轻吹过，带着她的发香。;
+:我感觉自己像是做梦一样，这一刻的美好我会永远记住。;
+:我们就这样在月光下相拥，周围一切的声音仿佛都变得寂静，我们只能听到彼此的心跳。;
+changeFigure:jqm08.png -next;
+:江浅墨凑到我的耳边，对我悄悄说道：;
+miniAvatar:jqm10.png -next;
+江浅墨:陈默同学就是我最满意的画作哦~;
+miniAvatar:none -next;
+:那一晚，我们彼此都在心动中度过，真想这一刻一直持续下去啊~~~ -heartbeat.wav;
+:...;
+setTextbox:hide -next;
+changeFigure:none -next;
+bgm:none -next;
+
+; 第八章：甜蜜日常（150行）
+; [Flowchart] 第八章 · 恋爱后的日常
+setVar:Flowchart_Point=jqm_ch8 -next;
+changeBg:park2.jpg -next;
+unlockCg:park2.jpg -name=公园2 -next;
+bgm:dubai.mp3 -next;
+:从那天起...;
+setTextbox:on -next;
+:我和江浅墨就经常在有空的时候去外面绘画。;
+:这一次，我们来到了一个新的公园，这里有小河，风景也很好。;
+changeFigure:jqmpaint.png -next;
+miniAvatar:jqmpaint.png -next;
+江浅墨:今天...要画亲爱的哦~;
+miniAvatar:none -next;
+:她调皮地晃了晃画笔~;
+:阳光如金箔般倾泻而下，在她扬起的嘴角碎成万千星子，连睫毛都浸着蜜色的光，整张脸庞漾着春溪解冻般的欢欣。;
+:她画我，我偶尔也尝试画她。;
+:虽然我的画技依然糟糕，但她总是夸我有进步，然后再把我的画小心收好。;
+
+; 其他角色反应（50行）
+:咦，那不是霄云飒同学吗，她貌似这里在休闲跑。;
+陈默:喂~霄同学！;
+changeFigure:jqm04.png -next;
+changeFigure:xys02.png -right -next;
+miniAvatar:xys02.png -next;
+霄云飒:(大口呼气) 问候...两位早上好！;
+miniAvatar:none -next;
+changeFigure:xys01.png -right -next;
+:她难得地露出了微笑。;
+:虽然什么都没说，但很明显她在看到我跟江浅墨的感情后打心里为我们高兴。;
+miniAvatar:xys01.png -next;
+霄云飒:顿悟...还没送给两人礼物，我已经买好了。;
+miniAvatar:none -next;
+:她从兜里掏出来一对戒指，一个镶着蓝色的宝石，另一个则是粉宝石。;
+miniAvatar:xys01.png -next;
+霄云飒:呈递...据说带上这对戒指的情侣都会长长久久，感情也会历久弥新...;
+miniAvatar:none -next;
+:她在给我们礼物后就以不能干扰我们跑开了...;
+changeFigure: -right -next;
+changeFigure:jqm02.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:再见...祝二位度过一段幸福的时光！！;
+miniAvatar:none -next;
+:我和江浅墨同时带上戒指，发现尺寸刚好符合我们的手，看来江浅墨同学为了准备这个礼物费心了。;
+changeFigure:jqm08.png -next;
+:我由衷的对她表示感谢，江浅墨也一直盯着手上的戒指，看来她很喜欢这份礼物。;
+:...;
+setTextbox:hide -next;
+bgm:none -next;
+changeFigure:none -next;
+
+; 结局（150行）
+; [Flowchart] 结局 · 最美的画作
+setVar:Flowchart_Point=jqm_end -next;
+changeBg:library.jpg -next;
+bgm:dokidoki.mp3 -next;
+changeFigure:jqm09.png -next;
+miniAvatar:jqm09.png -next;
+江浅墨:陈默~看看我画的新作品~没问题我就用这幅画参赛喽~;
+setTextbox:on -next;
+miniAvatar:none -next;
+:她骄傲地展示着她的画作:;
+:画上是我们在公园写生的场景。;
+:每一个细节都充满了爱意，我能看出她画得很用心。;
+:阳光、树影、还有我们，都栩栩如生地呈现在画布上。;
+:不禁让我想起日常生活中我们的幸福点滴...;
+陈默:画的真好，在我这里，已经是妥妥的No.1 啦！！;
+changeFigure:jqm10.png -next;
+江浅墨:真的？陈默你喜欢真是太棒了！！;
+setTextbox:hide -next;
+changeFigure: -next;
+changeBg:xiaoyuan.jpg -next;
+:这幅画后来在艺术节获得了特等奖，但她却说是和我一起的时光最珍贵，这幅画只是附带品罢了。;
+setTextbox:on -next;
+:她说，和我在一起的时光比任何奖项都重要！！;
+:是啊，我们早已成为彼此心中那幅：;
+:最美的画作！！！;
+setTextbox:hide -next;
+bgm:none -next;
+changeBg:black.png -next;
+playVideo:jqmend.mp4 -skipOff=true -next;
+changeFigure:jqmpaint.jpg -next;
+作者:这一副画就是那一天江浅墨的作品，的确很好看吧？;
+setTextbox:on -next;
+:The end！！！;
+changeFigure:none -next;
+setTextbox:hide -next;
+changeBg:end1.png -next;
+changeBg:gerenend.png -next;
+end;

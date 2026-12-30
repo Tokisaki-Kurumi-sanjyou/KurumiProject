@@ -1,0 +1,22 @@
+;这是未答应成为模特选项
+changeFigure: -right -next;
+陈默:抱歉，江同学，我还有点事...;
+setTextbox:on -next;
+changeFigure:jqm05.png -next;
+miniAvatar:jqm05.png -next;
+江浅墨:我不会占用你太多时间的...;
+陈默:啊...不是！！我不是不想帮助江同学啦~~只是我实在是有点事得去办呢...;
+miniAvatar:jqm05.png -next;
+江浅墨:这样啊，那好吧... 你快去忙吧！！;
+:江浅墨看起来并没有生气，也是，她性格那么开朗，怎么会这么容易发怒呢 。;
+陈默:不好意思啦~~那我先走了。;
+changeFigure:jqm02.png -next;
+miniAvatar:jqm02.png -next;
+江浅墨:好！快去吧！;
+:我快步向着食堂走去...;
+changeFigure:none -next;
+miniAvatar:none -next;
+:要是让江浅墨知道我的急事是肚子饿了，她会不会锤我？？;
+:想到这里我的内心出现了一点没有帮助他人的愧疚...;
+:算了，事已至此，先吃饭吧！;
+setTextbox:hide -next;

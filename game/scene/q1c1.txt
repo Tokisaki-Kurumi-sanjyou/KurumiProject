@@ -1,0 +1,63 @@
+setVar:zmr=zmr+1 -next;
+; 张梦柔好感度加1
+changeBg:classroom.jpg -next;
+陈默:我明白了，谢谢会长的药。;
+setTextbox:on -next;
+changeFigure:zmr02.png -next;
+miniAvatar:zmr02.png -next;
+张梦柔:不用不用，都是同学，互相帮助是应该的......;
+bgm:none -next;
+playEffect:shangkeling.wav -volume=50 -next;
+miniAvatar:none -next;
+:上课铃响了。;
+miniAvatar:zmr02.png -next;
+张梦柔:那个，用完了放我桌子上就行...;
+她说完就打算回座位...;
+陈默:会长，等一下！;
+:我叫住了会长。;
+changeFigure:zmr01.png -next;
+miniAvatar:zmr01.png -next;
+张梦柔:欸？！陈同学你还有什么事情？;
+miniAvatar:none -next;
+:我嘞个蜜汁脸红......;
+陈默:谢谢你会长，你今天真好看！;
+:说完我一脸坏笑看着她，果然......;
+changeFigure:zmr03.png -transform={"position":{"y":0}} -next;
+miniAvatar:zmr03.png -next;
+张梦柔:你你你，你在说什么啊！！！;
+setAnimation:move-front-and-back -target=fig-center -next;
+changeFigure:zmr03.png -next;
+setTransform:{"position":{"x":-10000}} -target=fig-center -duration=0 -next;
+changeFigure: -next;
+miniAvatar:none -next;
+:她害羞地回到座位上，匆忙地摊开书本很努力地阅读......;
+其他同学:盯......;
+男同学A:玛德，黎泳赶紧来再给他一棍吧！;
+男同学B:我不想看到他跟我的女神谈在一块啊......;
+男同学C:该死啊，默同学该死啊！！！！;
+:.......;
+playEffect:xiakeling.wav -next;
+:时间过得很快，一转眼就下课了。
+playEffect:none -next;
+:我得赶紧把药喷上，然后还给会长。
+bgm:penji.wav -next;
+:呲...呲...
+:OK啦!
+bgm:none -next;
+:我移步到张梦柔会长的座位前，她正在一丝不苟地做着数学题。
+bgm:xiuxian.mp3 -next;
+陈默:会长....这是你的喷剂。;
+changeFigure:zmr04.png -next;
+miniAvatar:zmr04.png -next;
+张梦柔:好点了吧？？？;
+miniAvatar:none -next;
+陈默:嗯，会长的喷剂真是有效，我的手一喷就好！而且我感觉这瓶喷剂的罐子上有一股独特的会长的香气...;
+changeFigure:zmr03.png -next;
+张梦柔:什...什么？香气什么的，好奇怪啊...拿给我，下次不给你用了！！;
+miniAvatar:none -next;
+:她一把抢过我手里的喷剂。;
+:没想到平日里舒雅大气的会长也会有这么可爱的一面...  今天我选择接受帮助真是太~对~了~（罗太音）;
+陈默:不管怎么说，还是谢谢班长了。;
+:我说完就回到了座位上。;
+changeFigure:none -next;
+:瞟了一眼会长，她的脸还是红红的，卡哇伊~;

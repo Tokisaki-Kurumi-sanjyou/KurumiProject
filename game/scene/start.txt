@@ -1,0 +1,704 @@
+;张梦柔的好感度
+setVar:zmr=0  -next;
+;江浅墨的好感度
+setVar:jqm=0  -next;
+;霄云飒的好感度
+setVar:xys=0  -next;
+;最后一次选择帮助的人，用于个人线入口判断
+setVar:Flowchart_Final_Route=0 -next;
+
+;CG是否播放
+setVar:cgplay1=false -global -when=global.cg_played==null -next;
+
+intro:这里是油矿区   ||虽然是一个小地方||却也是一个美丽的地方||高中除外...... -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500 -next;
+changeBg:black.png -next;
+unlockCg:black.png -name=一片漆黑 -next;
+:油矿高中是油矿区里唯一的高级中学，这里的校长黎泳治校作风粗硬，偶现体罚式训导；食堂菜品寡淡难吃，食材鲜度也遭学生私下议论 。
+:而恰好校长是我们的班主任，这使得班上同学们"怨声载道"。
+:黎泳不仅教学质量极差，就连班级的氛围也它变得沉重。
+:原本开朗的我也逐渐沉没在这压力之中，难以脱身。
+setTextbox:hide -next;
+bgm:naozhong.mp3 -next;
+:叮铃铃......叮铃铃.......;
+setTextbox:on -next;
+陈默（我）:byd，又得上学去了，天天睡不够六个小时......;
+setTextbox:hide -next;
+bgm:none -next;
+changeBg:cmbedroom.jpg -next;
+unlockCg:cmbedroom.jpg -name=陈默的卧室（白天） -next;
+:我醒了过来，本来还想发会儿呆，但是一看表....woc！6点8分了！！我得走了！！！;
+setTextbox:on -next;
+:我冲着还在睡觉的爸妈喊了句：我上学去了！！！    然后就走出家门,准备去学校......;
+playEffect:closedoor.mp3 -next;
+setTextbox:hide -next;
+changeBg:zoulang.jpg -next;
+unlockCg:zoulang.jpg -name=走廊 -next;
+陈默（我）:啊啊啊啊啊......劳苦的一天，又开始了！！！！！（悲） -notend;
+setTextbox:on -next;
+;CG展示！
+setTransition: -target= -enter=shockwaveOut -exit= -next;
+setTextbox:hide -next;
+
+jumpLabel:CGunplay -when=cgplay1==true;
+setVar:global.cg_played=1 -global -next;
+setVar:cgplay1=true -global -next;
+;CG部分
+callScene:introCG.txt  ;
+;CG end!!
+
+label:CGunplay -next;
+changeBg:xiaoyuan.jpg -next;
+unlockCg:xiaoyuan.jpg -name=学校大门（白天） -next;
+:呼呼......终于到学校了！！ 啊？？？六点15了？完了，这个点黎泳肯定到了！！！;
+:黎泳不仅是我们学校的校长，也是我们班的语文老师兼班主任。虽然是个人都会疑惑他这个教学水平是怎么当上的高中老师，但是他还真当上了...;
+setTextbox:on -next;
+playEffect:run.mp3 -next;
+:我匆忙上楼，在教室后门往里一看：;
+playEffect:none -next;
+setTextbox:hide -next;
+changeBg:classroom.jpg -next;
+unlockCg:classroom.jpg -name=教室（白天） -next;
+playEffect:morningread.mp3 -next;
+changeFigure:nuhouly.png -right -next;
+miniAvatar:nuhouly.png -next;
+黎泳:激情早读！你们的激情呢？？？？ 浮躁！！;
+setTextbox:on -next;
+miniAvatar:none -next;
+:也许是黎泳的淫威所迫，也或许是害怕被它用扫把棍敲手，早读的声音还真大了一点.....;
+啊叭叭叭叭叭叭...... 好家伙，这早读跟菜市场卖菜有啥区别？我嘀咕道。 虽然现在进去凶多吉少，但是我也只能硬着头皮上了！！;
+changeFigure: -right -next;
+陈默:那个....报告....;
+playEffect:none -next;
+:最怕教室里的突然声音消失.. 因为这通常不是啥好事呢....;
+changeFigure:normally.png -right -next;
+miniAvatar:normally.png -next;
+miniAvatar:halfnormally.png -next;
+黎泳:来，陈默，你告诉我现在几点？？？   我看就是你浮躁的最腻害！想挨棍子了是吧？？？来，棍子拿来！;
+miniAvatar:none -next;
+:果然，我今天出门没看黄历，这就是代价吗？'我嘞个刚~今天是撞到了，算我倒霉' 我心里叫道...;
+:但是我毕竟只是学生，没法违抗'圣旨'。嘛，强龙不压地头蛇，我只好暂时低头。;
+:我从教室后的扫把堆中找了一根扫把，灰溜溜的从过道靠近黎泳，把扫把递给他...;
+陈默:给......;
+changeFigure:ngly.png -right -next;
+miniAvatar:ngly.png -next;
+黎泳:都给我记住了，以后谁再迟到，可不是一棍子了，至少两棍子！ 来，伸左手！;
+miniAvatar:none -next;
+:说罢，他翻转扫把，将把扫把棍着对我的手心。;
+playEffect:gunzi.mp3 -next;
+:啪！！ 它丝毫不因我们只是学生而手软，它甚至是抡圆了胳膊打下来的...;
+:疼痛在我手上逐渐蔓延开来，我却因为脸面，不能做出什么反抗...;
+changeFigure:normally.png -right -next;
+miniAvatar:halfnormally.png -next;
+黎泳:扫把放回去吧...;
+miniAvatar:none -next;
+:说罢，他把扫把扔给我，我把它放回扫把堆，回到座位上，翻开书，漫不经心的读着...;
+:早读就这样浑浑噩噩地结束了。黎泳也离开了教室...;
+setTransform:{"position":{"x":1200}} -target=fig-right -duration=1500 -next;
+:byd,走之前还看爷一眼，晦气.....;
+setTextbox:hide -next;
+不过，虽然时间很短，我也可以休息一下了......  班级里也逐渐热闹起来，跟趴在桌子上半死不活的我形成了鲜明对比 。;
+bgm:xiuxian.mp3 -next;
+unlockBgm:xiuxian.mp3 -name=休闲 -next;
+setTextbox:on -next;
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:欸~~~手手还痛痛吗？？;
+:byd，来找事是吧？？？;
+:我本来被打一棍子心情就不好，结果还有人来烦我，刚想起来理论，一抬头：;
+陈默:你小子..... 给我泼凉水来了？;
+贾徐周:没有没有，我哪敢啊？我是来关心同学的，sorry啦~;
+陈默:道歉这么快？你小子，有什么事找我吧？？;
+changeFigure:jxz02.png -left -next;
+miniAvatar:jxz02.png -next;
+贾徐周:还真是，默大人！！！数学作业借我抄抄吧，我导数实在是写不出来啊...... 我导不出来啊，怎么办啊......;
+miniAvatar:none -next;
+:他最后一句话提高了嗓音，拉长了音调，周围同学都向我们看来，尤其是几个女同学还在一旁捂着嘴笑...;
+女同学A:那个....陈默你跟贾徐周同学难道说是......;
+陈默:你从哪里看出来的啊？？我们说的此’导‘非彼'导'！ 我们在讨论数学作业啊kora！;
+女同学A:搜得寺内，我还以为.... 我还以为马上可以看到我昨天晚上看到的小说里的情节呢~ 真是可惜啊~~~;
+:说完，她转身就走了，脸上的表情写满了：‘欸，真是无聊呢~~’;
+陈默:不是，你在可惜什么......;
+:为了不引起教室里的更多骚动，我把作业本扔给了他。;
+贾徐周:默大人的恩情还不完！我写完马上还给你。;
+:他回到了座位上。;
+setAnimation:exit -target=fig-left -next;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:那个，陈同学...你不要紧吧？手还在疼吗？;
+:看到我的好哥们回到了位置上，张梦柔来到了我的桌子旁边;
+miniAvatar:none -next;
+陈默:啊....我不要紧的......;
+miniAvatar:zmr01.png -next;
+张梦柔:我这里有一瓶云南白药，你拿去用吧，应该是很有效的。;
+miniAvatar:none -next;
+:我感受到了班级里其他男同学的目光。;
+男同学A:那可是我们的学生会会长大人啊，长得那么漂亮....怎么会？;
+男同学B:不可能，会长大人那么漂亮，是名副其实的高岭之花，那小子也没什么魅力，会长不会看上他的！;
+男同学C:包的啊，一定是会长大人心地善良，见不得同学的痛苦，才出手相助的！！！;
+男同学D:荔枝啊，集帅们！一会黎泳来了不给你们一锅端了？回头教室里的扫把全断了，值日同学会恨死你们的！;
+男同学A，B，C:咦~~想想就晦气啊....溜了溜了。;
+:终于，周遭的议论声消失了。;
+; [Flowchart] 选择 · 收下云南白药吗？
+setVar:Flowchart_Point=main_q1 -next;
+:撒，做出你的选择吧！;
+changeFigure:none -left -next;
+setTextbox:hide -next;
+;这里是q1
+choose:收下，随后真诚地谢谢会长:l_q1c1|谢绝会长:l_q1c2;
+
+
+label:l_q1c1 -next;
+;收下药选项
+callScene:q1c1.txt
+jumpLabel:endq1;
+
+
+
+label:l_q1c2 -next;
+;未收下药选项
+callScene:q1c2.txt
+jumpLabel:endq1;
+label:endq1 -next;
+;结束分支，继续剧情
+; [Flowchart] 第一章 · 美术委员的邀请
+setVar:Flowchart_Point=main_c2 -next;
+:众所周知，高中生是缺觉的。在经历不知多少次"睡着--头逐渐往下沉--砸到桌子--朦朦胧胧"的循环,终于...我也是熬到了中午。;
+
+changeFigure:jxz01.png -next;
+miniAvatar:jxz01.png -next;
+贾徐周:无精打采？饿货，你昨天导多了？？？;
+miniAvatar:none -next;
+陈默:我哪像你？跟磕了伟哥一样？？我是真好奇你每天哪里来的这么多劲...;
+miniAvatar:jxz02.png -next;
+贾徐周:不多BB，咱吃饭去吧,哥请你吃好的！;
+miniAvatar:none -next;
+陈默:咱们食堂？？？吃好的？？;
+:我实在无法把好吃和我们的食堂这两个词联系到一起....;
+:超绝热干面，白丸子炒棕丸子，食堂里每道菜师傅勾的芡跟502似的，用勺子舀起来愣是滴了2、3秒才滴回去...   想到这里我就鹅心。;
+:但是没办法，不吃得饿着啊啊啊啊啊啊 .....  (恶臭);
+陈默:嗨，一库走！（池沼）;
+changeFigure:none -next;
+changeBg:xiaoyuanmanbu.jpg -next;
+bgm:xiuxian2.mp3 -next;
+:我们走在去食堂的路上，学校里的花很漂亮... 我不禁看入了神。;
+changeFigure:jxz03.png -left -next;
+miniAvatar:jxz03.png -next;
+贾徐周:啊嘞？？？那是？？;
+miniAvatar:none -next;
+:我回过神来，顺着贾徐周目光的方向看去...;
+bgm:none -next;
+changeFigure:jqmpaint.png -right -next;
+bgm:guiguisuisuixiuxian.mp3 -next;
+:啊,是江浅墨同学啊...;
+:她可是班里超级有人气的活泼女孩呢。她还是美术委员，美术功底深厚，年级的板报都是她一手策划的呢。;
+:她的面前支撑着一个画板，画板前的她时而观察画板，时而观察着美丽的风景...;
+:这很明显是在画风景，现在从她身边走过恐怕会打扰她吧。;
+:贾徐周应该也注意到了这个问题，正带着我从旁边绕过她。;
+changeFigure:jqm01.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:啊，那个...两位稍等....;
+:？！！;
+:我俩只能转过身来...;
+changeFigure:jxz02.png -left -next;
+changeFigure:jqm03.png -right -next;
+miniAvatar:jqm03.png -next;
+江浅墨:啊，是陈同学和贾同学啊，Ciallo～ (∠・ω< )⌒★;
+playEffect:ciallo.mp3 -next;
+changeFigure:jqm02.png -right -next;
+miniAvatar:none -next;
+:听不懂，我听不懂啊...;
+:这柚子厨是不知天地为何物了吗？？？光天化日，朗朗乾坤，竟说出如此柚子之语...;
+:虽然如此，我还是礼貌地问道：;
+陈默:啊喏~江同学，你有什么事吗？;
+changeFigure:jqm03.png -right -next;
+miniAvatar:jqm03.png -next;
+江浅墨:是这样的，我想画一幅人物画。现在风景找好了，就是缺少人物呢，你跟贾同学能赏个脸当我的模特吗？很快的，我把轮廓定下来就放你们走。;
+miniAvatar:none -next;
+changeFigure:jxz04.png -left -next;
+miniAvatar:jxz04.png -next;
+贾徐周:那个，我就不必了，我还有点事。;
+miniAvatar:none -next;
+:说完贾徐周就双脚抹油--溜了。;
+:他边跑边回头朝我一笑：我在食堂等你。   我不打扰，我走了哈~（穿山甲音）;
+changeFigure:none -left -next;
+changeFigure:jqm04.png -right -transform={"position":{"x":-10,"y":50}} -next;
+miniAvatar:jqm04.png -next;
+江浅墨:贾同学，有什么急事吗 ..... ;
+miniAvatar:none -next;
+陈默:啊....我想应该是没有吧......;
+changeFigure:jqm01.png -right -next;
+miniAvatar:jqm01.png -next;
+; [Flowchart] 选择 · 答应当模特吗？
+setVar:Flowchart_Point=main_q2 -next;
+江浅墨:那就好，对了！陈同学，你能当我的模特吗？;
+miniAvatar:none -next;
+:噗...还是糊弄不过去啊...;
+setTextbox:hide -next;
+choose:答应江同学:l_q2c1|委婉拒绝:l_q2c2;
+
+
+label:l_q2c1 -next;
+callScene:q2c1.txt
+jumpLabel:endq2;
+
+
+
+label:l_q2c2 -next;
+callScene:q2c2.txt
+jumpLabel:endq2;
+label:endq2 -next;
+;结束问题2
+; [Flowchart] 第二章 · 体育课与泡面
+setVar:Flowchart_Point=main_c3 -next;
+changeBg:shitang.jpg -next;
+bgm:restaurant.mp3  -next;
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:呦，来了？？？;
+
+setTextbox:on -next;
+miniAvatar:none -next;
+陈默:嗨嗨嗨，来了嗷！;
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:吃啥？;
+miniAvatar:none -next;
+陈默:秘制小汉堡！既实惠，还管饱。;
+:主要是米饭的配菜实在是过于逆天，只能吃汉堡填饱肚子了...;
+miniAvatar:jxz01.png -next;
+贾徐周:行，我请你...;
+miniAvatar:none -next;
+:没等我发一会呆，贾徐周就带着他的饭和我的汉堡来到我跟前。;
+陈默:阿里嘎多？;
+miniAvatar:jxz01.png -next;
+贾徐周:不用谢，都是为父的爱啊...;
+miniAvatar:none -next;
+陈默:总有儿子想当爹，哎...癔症！！！;
+陈默:话说给我吃一口你的丸子呗？;
+:我没等他答应，就用手抓起来菜里的一颗丸子...;
+miniAvatar:jxz01.png -next;
+贾徐周:你tm是野蛮人，不会用筷子？？？;
+miniAvatar:none -next;
+陈默:不会！！！;
+:我把丸子塞入嘴里，轻轻一嚼...;
+:果然...;
+:尼玛是酸的！！！！！！;
+陈默:快吃，可好吃了，吃一颗想两颗！！;
+changeFigure:jxz03.png -left -next;
+miniAvatar:jxz03.png -next;
+贾徐周:真的？？？你油高也是出息了，也是终于改善食堂了吗？？哈基泳（指的是'德高望重'的校长） ，你这家伙终于办了件人事...;
+贾徐周:玛德一说到黎泳我就来气好吧，你说教学水平不行，性格还扫码了，我是真不知道...;
+miniAvatar:none -next;
+:怎么看他越说越起劲了...  不过，这是人之常情，可以理解，不如说感同身受...;
+:补...补兑！！！;
+作者:下面请允许我使用阴间bgm来衬托氛围....;
+bgm:none -next;
+bgm:lyzhuanshu.mp3 -next;
+:我赶快敲了敲桌子，再晚一下今天怕不是就要有两个人挨棍子了...;
+陈默:你先赶快闭嘴！！！;
+miniAvatar:jxz03.png -next;
+贾徐周:嗯？？？;
+miniAvatar:none -next;
+:我指了指他身后，黎泳赫然出没在食堂，这真是活见鬼！！！;
+changeFigure:cemianly.png -right -next;
+miniAvatar:none -next;
+黎泳:......;
+:他朝我们这看了一眼，或许是感觉大庭广众不好意思打骂学生，就将视线移开了。;
+:随后他打完饭就离开了食堂...;
+changeFigure:none -right -next;
+bgm:none -next;
+bgm:restaurant.mp3 -next;
+:好险...;
+changeFigure:jxz04.png -left -next;
+miniAvatar:jxz04.png -next;
+贾徐周:好险，我也是差点吃棍子了...这byd真阴魂不散啊...;
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:话说你觉得这个丸子好吃，真的...;
+miniAvatar:none -next;
+:他夹起一颗丸子放入嘴中，只是轻轻一咬...;
+changeFigure:jxz05.png -left -next;
+miniAvatar:jxz05.png -next;
+贾徐周:黎泳，我*** ！ -bi.wav;
+miniAvatar:none -next;
+changeFigure:none -left -next;
+:午饭时间过得很快，我俩也算是勉强填饱肚子了......;
+:话说，今天下午好像还有节体育课。 唉，又要大热天跑步了吗......;
+:也来不及找地方午休了，算了，直接上课去吧......;
+bgm:none -next;
+changeBg:playground.jpg -next;
+bgm:pkayground.mp3 -next;
+:我的天哪，好热啊...;
+
+playEffect:shangkeling.wav -next;
+:啊，上课了...;
+体育老师:来站队啦！！！;
+:瞬间大片人群涌向一起，形成了整齐的方阵。;
+:...;
+体育老师:OK，点名完成了，自由活动吧...哦对了，别伤着自己哦，要适当活动。;
+:贾徐周去跟其他同学打篮球了，我不会什么体育活动，就坐在操场旁边的树荫下乘凉...;
+:这时，一个身影映入我的眼帘。;
+changeFigure:xys01.png -next;
+:呦呦，这不是霄云飒吗？？我心里嘀咕道。;
+:霄云飒，人如其名，英姿飒爽，擅长各种体育活动，但是因为性格冷酷，貌似很少有人能跟她在一起相处。;
+:哦，好像要举行短跑比赛了，这应该是训练吧？？？;
+体育老师:各就位，预备~~;
+playEffect:falinggun.wav -next;
+:法令枪声，选手们都奋力向前跑去;
+setTransform:{"position":{"x":10000}} -target=fig-center -duration=500 -next;
+changeFigure:none -next;
+:好家伙，不亏是体育健将啊，这100m甩了第二名快2个身位...;
+:我久久不能把视线从霄云飒身上移开...;
+:好厉害...我的心中赞叹道 。;
+
+;tsjq指的是特殊剧情
+callScene:tsjq1c1.txt -when=jqm>=1
+callScene:tsjq1c2.txt -when=jqm<1
+;完成分支
+changeBg:classroom.jpg -next;
+:下一节课都快上课了，霄云飒才回到教室。;
+setTextbox:on -next;
+changeFigure:xys02.png -next;
+:她进来的时候看了我一眼，就回到了座位上...;
+changeFigure:none -next;
+:下午第二节是数学课，这是什么阴间排课？？？算了，挺一挺就过去了。;
+playEffect:shangkeling.wav -next;
+数学老师:送分题啊，同学们，这个圆锥曲线.........;
+:这能听进去也是神人了。;
+:......;
+changeBg:black.png -next;
+playEffect:xiakeling.wav -next;
+changeBg:classroomsunset.jpg -next;
+:我去，给我干傍晚来了。;
+bgm:xiuxian.mp3 -next;
+changeFigure:jxz01.png -left -next;
+miniAvatar:jxz01.png -next;
+贾徐周:晚饭，你怎么处理？？;
+miniAvatar:none -next;
+:我是真心不想吃食堂了......;
+陈默:泡面吧，咱们先去学校边上的栅栏那里。;
+:我们学校栅栏边上的草地很杂乱，但是明显有一条泥泞的路。;
+:显然是食堂太‘豪赤’导致同学们只能求助于马路对面的商店，这才把那条路踩出来了。;
+:高中内不允许有小商店，以前的学校里的小超市就是因为这个政策被拆掉。;
+:现在要买东西必须隔着栅栏把马路对面商店的阿姨叫过来，告诉她要买什么再给钱，最后阿姨还得透过栅栏把商品递给你才算完成任务。;
+:emm，不想那么多了，还是先把泡面买回来吧。;
+陈默:走吧！;
+changeFigure:jxz02.png -left -next;
+miniAvatar:jxz02.png -next;
+贾徐周:呃啊...来吧走起！！！！;
+miniAvatar:none -next;
+:唉，瓦批...;
+陈默:要是黎泳看到你这行为，包请你晚饭吃棍子的啊。没准再给你来一剂雷欧飞踢...;
+:奇了个怪，为什么我感觉屁屁一阵幻痛，仿佛真被挨了一脚...;
+setTextbox:hide -next;
+changeFigure: -left -next;
+bgm: -next;
+changeBg:schooltianqiaonight.jpg -next;
+:买晚饭了，天也已经黑了... 我们买完泡面，泡上开水后来到了学校的天桥。;
+setTextbox:on -next;
+bgm:quiet.mp3 -next;
+:这里很安静，晚风吹在身上，别说，挺凉快...;
+陈默:哇，在这里可以看到学校的全景欸，虽然这个地方被我们称作阴曹地府，但是这么看来也是不错滴~~;
+changeFigure:jxz03.png -left -next;
+miniAvatar:jxz03.png -next;
+贾徐周:你这么一说好像还真是哈，我去！这里能看到学生会办公室 ！！;
+changeFigure:jxz01.png -left -next;
+miniAvatar:none -next;
+:我还真没注意过，于是走到栏杆边，朝着贾徐周手指的方向看去...;
+:哦~~原来这么近啊，就在天桥下面一层...;
+:离我们直线距离不到5米，每一根毛都看得清清楚楚（AIPC广告）...;
+:咦？那不是张梦柔吗？？？;
+setTextbox:hide -next;
+changeFigure: -left -next;
+changeBg:xshroomlighton.jpg -next;
+changeFigure:zmr05.png -next;
+:张会长正在桌子上奋笔疾书，肯定是在处理各种复杂的学生事务。;
+setTextbox:on -next;
+贾徐周:张同学还真忙啊,学生会的工作真是麻烦。;
+陈默:好了，咱先吃面吧。;
+setTextbox:hide -next;
+changeFigure: -next;
+changeBg:schooltianqiaonight.jpg -next;
+贾徐周:说的也是...(吸溜、吸溜);
+setTextbox:on -next;
+:我看了一眼手表...;
+bgm:none -next;
+:不看不知道，一看吓一跳！！！;
+陈默:卧槽！！还有5分钟晚课！！！;
+bgm:funny.mp3 -next;
+changeFigure:jxz05.png -left -next;
+miniAvatar:jxz05.png -next;
+贾徐周:蛤？！;
+miniAvatar:none -next;
+:他开始狼吞虎咽,也许是有我今天早读的前车之鉴...;
+miniAvatar:jxz05.png -next;
+贾徐周:还不赶紧吃？！ 你不会是抖M吧？？？还想让黎泳打你几棍子才爽？？？;
+miniAvatar:none -next;
+; [Flowchart] 选择 · 怎么吃泡面？
+setVar:Flowchart_Point=main_q3 -next;
+陈默:你踏马别开这种恶俗的玩笑啊喂！！！！！;
+
+
+
+;问题3
+changeFigure:none -left -next;
+setTextbox:hide -next;
+choose:我也狼吞虎咽:l_q3c1|稍微加快速度:l_q3c2;
+
+
+label:l_q3c1 -next;
+callScene:q3c1.txt
+jumpLabel:endq3;
+
+
+
+label:l_q3c2 -next;
+callScene:q3c2.txt
+jumpLabel:endq3;
+label:endq3 -next;
+
+;结束问题3！！
+changeBg:classroomlighton.jpg -next;
+bgm:xiuxian.mp3 -next;
+:我刚回到教室，上课铃就响了... -shangkeling.wav;
+setTextbox:on -next;
+:但是我太累了，就趴在了桌子上......;
+changeBg:black.png -next;
+setTransition: -target=bg-main -enter=shockwaveIn -exit= -next;
+:......;
+playEffect:xiakeling.wav -next;
+changeBg:classroomlighton.jpg -next;
+setTransition: -target=bg-main -enter=shockwaveIn -exit= -next;
+:我竟然不知不觉睡着了，醒来已是放学时间。（日常操作）;
+:那我运气还算好的，没被黎泳抓到，不然他非揪着我的耳朵把我提溜起来，再狠狠地骂我一通......;
+:我看了一眼，班里大部分同学都疲惫不堪，只有那几个顶尖学霸还在'孜孜不倦'的学习。;
+:我看到了平时喜欢跟我玩先辈梗的大学霸--庞贝。;
+:我们俩平时见面从来不用日常问候，而是用’哼~~‘代替，十分的新鲜，十分的有趣。;
+:为什么感觉庞贝就不会累呢，他一直在盯着课本眼都不眨一下的......    怪不得是我们班的理科怪人，数学好几次满分的天才啊...;
+作者:庞贝如果你看到了这里，我要向你道歉，因为我考虑人物名时把你漏了，你就先当个没有立绘的NPC吧.....红豆泥抱歉！！！！！（鞠躬）;
+:算了，我先回家了。;
+:我叫上贾徐周一起走出了校门。;
+setTextbox:hide -next;
+bgm:none -next;
+changeBg:fangxuelu.jpg -next;
+bgm:night.mp3 -next;
+:我跟贾徐周基本上每天晚上都一起回家，因为家是一个小区的，放学路上有个伴也挺好...;
+setTextbox:on -next;
+:我们的家离这里大概两公里吧，所以我们都是骑车上下学的。;
+:一路上我们有说有笑，这也是我劳苦的一天里最放松的时候...;
+setTextbox:hide -next;
+changeBg:cmbedroom3.jpg -next;
+:就这样我回到了家。跟爸妈打过招呼后我就回到了自己的房间 。;
+setTextbox:on -next;
+:我把书包扔在地上，一屁股瘫坐在椅子上...;
+陈默:呼啊~~~爽~~~;
+:可是一静下来，脑子里就想起来今天发生的许多事...;
+:也许真的跟贾徐周说的一样，我今天是犯了桃花运，但是同时今天也是我这个宅宅跟女生交流最多的一天，总有一种说不清的感觉。;
+:是一种既令人愉悦又让人害怕失去它的陌生感觉。;
+陈默:（小声嘀咕）我这是恋爱了？？？;
+:不过我很快地否定了自己。;
+陈默:怎么可能呢，我一个宅怎么可能得到女生的喜爱呢？？？    哎哎，是不是我'大姨夫'到了？  今天干脆早点躺床上算了，没准当一次传奇机长我就会冷静下来呢......;
+:洗漱之后我关了灯,扑到床上......;
+changeBg:cmbedroom2.jpg -next;
+playEffect:light.mp3 -next;
+bgm:none -next;
+bgm:funny2.mp3 -next;
+:芜湖，传奇机长陈默，请求起飞！！！;
+changeFigure:plane.png -left -transform={"position":{"x":-1360}} -next;
+:我准备好起飞所需要用到的材料，然后就开始一发不可收拾得自由飞翔。;
+setTextbox:hide -next;
+setTransform:{"position":{"x":10000}} -target=fig-left -duration=4000 -next;
+playEffect:plane.wav -next;
+:对话;
+陈默:爽~~;
+setTextbox:on -next;
+changeFigure: -left -next;
+:我也是忍不住轻哼起来...;
+陈默:果然飞行任务是辛苦的，执行完了好累啊。（哈欠）;
+:那今天就先睡了吧......;
+:我还没来得及想那么多就逐渐失去了意识......;
+setTextbox:hide -next;
+bgm:none -next;
+changeBg:black.png -next;
+playVideo:zhuanchang1.mp4 -skipOff=true -next;
+bgm:naozhong.mp3 -next;
+:Man，what can I say ？？？;
+setTextbox:on -next;
+:感觉没睡几个小时啊....;
+:算了，还是赶紧起床吧...  ;
+changeBg:cmbedroom.jpg -next;
+setTransition: -target=bg-main -enter=circle_expand -exit=0 -next;
+bgm:none -next;
+; [Flowchart] 第三章 · 学生会室的第一夜
+setVar:Flowchart_Point=main_c4 -next;
+:新的一天，新的起点，新的...痛苦。;
+:没错，还是早起上学的痛苦，不过相对于昨天而言，为什么我会萌生一丝想去学校的想法呢？;
+:我像往常一样跟父母告别后就骑车去往学校。;
+setTextbox:hide -next;
+changeBg:classroom.jpg -next;
+changeFigure:halfnormally.png -right -next;
+:一进教室，就发现黎泳貌似早早来到了教室，看来因为我，班级进入了迟到的'严抓严打'时期.... -shangkeling.wav;
+setTextbox:on -next;
+:我去，一来就打铃了，今天也是卡点吗？我真是太强了...;
+:黎泳见到我卡点来学校，虽然脸上很明显写着'不满'两字，但是由于我并没有迟到，也只好保持沉默...;
+:开始早读了。;
+bgm:morningread.mp3 -next;
+:黎泳眼看今天是抓不到练习棍法的对象了，没待一会儿也就悻悻得离开了教室...;
+:但是走之前他还看了我一眼，眼神仿佛是再说：今天算你走运，下次别栽到我手里！！！;
+changeFigure:none -right -next;
+陈默:玛德，我成它的'重点培养对象'了...;
+changeFigure:jxz02.png -left -next;
+:贾徐周也注意到了黎泳那'意味深长'的眼神，他用书本遮住脸，回头对着我坏笑...;
+miniAvatar:jxz02.png -next;
+贾徐周:（低声）某人成为'棍之勇者'的眼中钉喽~;
+changeFigure:none -left -next;
+miniAvatar:none -next;
+:棍之勇者...噗！;
+:我差点把口水喷出来，但毕竟黎泳才刚出教室，还是得憋住...;
+:就这样，我的早读就在笑与不笑的叠加态中度过了...... ;
+bgm:none -next;
+:上午的课程依旧无聊到让人想睡觉，午饭依旧是吃一口吐两口，然而到了下午第二节课快要下课时，黎泳突然进班宣布了一件有意思的事情。;
+bgm:xiuxian.mp3 -next;
+changeFigure:cemianly.png -right -next;
+陈默:卧槽原来它还有这种表情吗？？我以为它只会摆着一张司马脸...;
+miniAvatar:cemianly.png -next;
+黎泳:咳咳，全体目光向我看齐嗷，我宣布一件事：;
+黎泳:下周五举行运动会！;
+miniAvatar:none -next;
+同学们:芜湖，起飞！！ -handclap.mp3;
+changeFigure:halfnuhouly .png -right -next;
+miniAvatar:halfnuhouly .png -next;
+黎泳:安静！！！;
+changeFigure:cemianly.png -right -next;
+miniAvatar:cemianly.png -next;
+黎泳:该学习的还是要好好学习，关于运动会的置办，我就请张梦柔同学为代表解决。;
+changeFigure:zmr05.png -left -next;
+setAnimation:nod -target=fig-left -next;
+miniAvatar:zmr05.png -next;
+张梦柔:我明白了。;
+miniAvatar:cemianly.png -next;
+黎泳:你是学生会会长，一定要肩负起责任，你也可以找几个同学跟你一起置办，当然这取决于你，老师也是因为每日公务缠身，所以没法提供有效的帮助。;
+黎泳:我不仅是班主任，更是这个学校的校长，身为校长，我必须把我们班的荣誉高高的举过我们的头顶。;
+miniAvatar:none -next;
+作者:（这句话真不是作者喝多了想出来的，是真人真事......）;
+黎泳:为了让运动会顺利完美地进行，我决定晚自习抽出一个小时让相关人员进行规划准备，地点就定在学生会办公室吧，就到这里。;
+miniAvatar:none -next;
+:他说完就离开了。;
+changeFigure:none -right -next;
+changeFigure:none -left -next;
+:又过了大概15分钟....;
+playEffect:xiakeling.wav -next;
+:下课了.....;
+:班级里面果然是充满躁动...大伙似乎都很兴奋。;
+:张梦柔见同学们都还在教室，就从座位上站起来：;
+changeFigure:zmr02.png -left -next;
+miniAvatar:zmr02.png -next;
+张梦柔:有意愿来参加置办的同学可以来找我。;
+miniAvatar:none -next;
+:但是貌似并没有什么同学积极报名...;
+:想来也是，这毕竟是个苦差，几个人要置办好一个年级的运动会，工作量实在是太大了...;
+miniAvatar:zmr05.png -next;
+张梦柔:总之，谁有意愿随时来找我就行。;
+miniAvatar:none -next;
+:看同学们没什么反应，张梦柔就坐下了......;
+changeFigure:none -left -next;
+changeBg:classroomlighton.jpg -next;
+:时间很快到了晚上。 第一节晚课下课时......;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:那个，陈同学，你能来帮助我一起筹备运动会吗？？;
+miniAvatar:none -next;
+陈默:欸？为什么会问我呢？？;
+miniAvatar:zmr02.png -next;
+张梦柔:你也看到了，班里的同学都没有什么意愿来协助我，而且...;
+miniAvatar:none -next;
+陈默:而且？;
+changeFigure:zmr07.png -left -next;
+miniAvatar:zmr07.png -next;
+张梦柔:而且...陈同学，你是特别的啊...;
+bgm:none -next;
+miniAvatar:none -next;
+:！！！;
+bgm:heartbeat.wav -next;
+:奇怪，为什么我的心跳突然这么快？怎么感觉张同学的表情有一丝坏笑，我的错觉吗？;
+:我顾不上思考张梦柔的表情了。这种心跳十分微妙，并不是紧张或者害怕时的剧烈刺激心跳，而是一种令人舒服、冲动的心跳，想让时间定格在这里的心跳...;
+:我强装着镇定：;
+陈默:哪里特殊啊？;
+miniAvatar:zmr07.png -next;
+张梦柔:这个嘛，你来帮我的话就告诉你...;
+miniAvatar:none -next;
+:换做平时，我一定会拒绝这么奇怪的要求，但是如今我却开不了口...;
+:我的心里不允许我做出违心的选择...;
+陈默:好，我答应你！;
+changeFigure:zmr02.png -left -next;
+miniAvatar:zmr02.png -next;
+张梦柔:好的，那么过一会就来学生办公室吧，我们好~好~商~量。;
+miniAvatar:none -next;
+:说完她就转身向座位走去。;
+:等等，好像有一个重要的问题没有回答...;
+陈默:等一下会长，我到底...哪里...特殊?;
+changeFigure:zmr07.png -left -next;
+miniAvatar:zmr07.png -next;
+张梦柔:这个嘛......陈同学你.....特别好骗呢。;
+bgm:none -next;
+bgm:funny.mp3 -next;
+miniAvatar:none -next;
+:她说完扭头就跑，留下了原地发呆的我......;
+changeFigure:none -left -next;
+miniAvatar:none -next;
+:原来是这方面特殊啊....;
+:虽然我听到理由后感觉像是被泼了一身冷水，但是无奈言既出，驷马难追，还是去吧...;
+playEffect:shangkeling.wav -next;
+:晚自习的铃响了...;
+bgm:none -next;
+:教室里马上变得安静，生怕黎泳从窗户那里'鬼探头'然后'吃俺老黎一棍'（超级小连招）。;
+:等到离放学还有一个小时，我收拾东西准备去学生会室。;
+changeBg:schoollouti.jpg -next;
+bgm:xiuxian2.mp3 -next;
+changeFigure:jqm03.png -next;
+miniAvatar:jqm03.png -next;
+江浅墨:啊，陈同学，Ciallo～ (∠・ω< )⌒★    。 -ciallo.mp3;
+miniAvatar:none -next;
+:由于是在楼道里，所以这一声可谓是"空谷传响，哀转久绝"...;
+:柚子厨...唉算了，我无心评价。;
+陈默:江同学，你怎么在这里？;
+changeFigure:jqm01.png -next;
+miniAvatar:jqm01.png -next;
+江浅墨:是会长让我去学生会办公室找她，帮她一块处理运动会的准备工作。;
+miniAvatar:none -next;
+陈默:哦~我跟你一样呢，咱们一块走吧。;
+changeFigure:jqm02.png -next;
+setAnimation:nod -target=fig-center -next;
+miniAvatar:jqm02.png -next;
+江浅墨:好的 。;
+changeFigure:none -next;
+miniAvatar:none -next;
+setTextbox:hide -next;
+bgm:none -next;
+playVideo:zhuanchang1.mp4 -skipOff=true -next;
+
+
+
+
+;鉴赏模式更新
+unlockCg:black.png -name=Opening -next;
+unlockBgm:naozhong.mp3 -name=Morning Bell -next;
+unlockCg:cmbedroom.jpg -name=Bedroom -next;
+unlockCg:zoulang.jpg -name=School Hallway -next;
+unlockCg:classroom.jpg -name=Classroom -next;
+unlockBgm:morningread.mp3 -name=Morning Reading -next;
+unlockCg:shitang.jpg -name=Cafeteria -next;
+unlockBgm:restaurant.mp3 -name=Lunch Time -next;
+unlockCg:playground.jpg -name=Playground -next;
+unlockBgm:pkayground.mp3 -name=Sports Class -next;
+unlockCg:schooltianqiaonight.jpg -name=Night Bridge -next;
+unlockBgm:quiet.mp3 -name=Quiet Night -next;
+unlockCg:xshroomlighton.jpg -name=Council Room -next;
+unlockBgm:xiuxian2.mp3 -name=Afternoon Breeze -next;
+unlockBgm:lyzhuanshu.mp3 -name=Principal's Theme -next;
+
+
+
+
+
+changeScene:start2.txt

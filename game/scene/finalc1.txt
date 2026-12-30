@@ -1,0 +1,18 @@
+;江浅墨
+setVar:jqm=jqm+1 -next;
+setVar:Flowchart_Final_Route=1 -next;
+miniAvatar:none -next;
+陈默:那个....我来帮助江浅墨同学做美术宣传吧...... 虽然我不会复杂的绘画技术，但是简单的勾勒线条和上色还是没问题的。;
+陈默:总之可以为江浅墨同学减少压力！;
+changeFigure:jqm02.png -left -next;
+setAnimation:nod -target=fig-left -next;
+江浅墨:太好了，有了陈同学的帮助我一定会画出超好看的宣传画的！！！;
+江浅墨:谢谢你啦，陈同学。;
+miniAvatar:zmr02.png -next;
+张梦柔: 不错的选择，别忘了忙完继续来帮我们。;
+miniAvatar:xys01.png -next;
+霄云飒:同意，的确是个不错的选择呢......;
+miniAvatar:none -next;
+:就这样，我们完成了新的工作规划。;
+bgm:none -next;
+setTextbox:hide -next;

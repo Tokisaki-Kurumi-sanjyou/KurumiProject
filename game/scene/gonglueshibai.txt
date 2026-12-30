@@ -1,0 +1,26 @@
+
+changeBg:xiaoyuan.jpg -next;
+bgm:dream.mp3 -next;
+:从那以后，我只要在空闲时间就会去办公室闲聊，那个地方承载着很多回忆。;
+setTextbox:on -next;
+:好在，我的朋友们似乎也忘不掉这段经历，她们也常来办公室放松。;
+changeFigure:jxz01.png -next;
+miniAvatar:jxz01.png -next;
+贾徐周:发什么呆呢，儿砸？ 快走吧，要上课啦！;
+miniAvatar:none -next;
+:我看了一眼手表，我去！还有两分钟就上课了？？？;
+playEffect:run.mp3 -next;
+:我跟贾徐周像往日一样奔向了教学楼......;
+:可是跟往日不同的是，我不再经常的愁眉苦脸，而是时刻面带着开心的笑容。;
+:我知道，我仍需面对黎泳的淫威和难以承受的学习压力，有时我也会难过、也会沮丧、也会恐惧......;
+:但是我知道我的身旁有跟我一样的朋友们，我们之间在互相打气！;
+:我们之间的相互鼓励使得我相信无论遇到什么困难，总有朋友们为我发声、为我出力！！;
+:这种感觉使我不畏艰难，勇于直面今后的生活，也让我的心里充满暖意。;
+:啊啊......有了更多的朋友，真是一件幸福的事情啊......;
+changeFigure:none -next;
+setTextbox:hide -next;
+changeBg:end1.png -next;
+changeBg:gerenend.png -next;
+bgm:none -next;
+changeBg:black.png -next;
+end;

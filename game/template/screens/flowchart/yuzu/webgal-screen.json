@@ -1,0 +1,103 @@
+{
+  "screen": "flowchart",
+  "variantId": "yuzu",
+  "name": "Yuzu · 海军蓝与明黄剧情流程图",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "style": "style.scss",
+  "parts": [
+    {
+      "id": "backdrop",
+      "name": "流程图背景",
+      "selector": ".YZ_screen",
+      "kind": "container",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "header",
+      "name": "顶部栏",
+      "selector": ".YZ_header",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "brandTitle",
+      "name": "顶部标题文字",
+      "selector": ".YZ_brandTitle",
+      "kind": "text",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "leftPanel",
+      "name": "左侧故事面板",
+      "selector": ".YZ_left",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "preview",
+      "name": "章节预览图",
+      "selector": ".YZ_preview",
+      "kind": "container",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "mapArea",
+      "name": "流程图区域",
+      "selector": ".YZ_map",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "canvas",
+      "name": "流程图画布",
+      "selector": ".YZ_canvas",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "node",
+      "name": "章节节点",
+      "selector": ".YZ_node",
+      "kind": "container",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "nodeLabel",
+      "name": "节点标题",
+      "selector": ".YZ_nodeLabel",
+      "kind": "text",
+      "stateHostSelector": ".YZ_node",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "routeRail",
+      "name": "角色路线栏",
+      "selector": ".YZ_right",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "routeCard",
+      "name": "角色路线卡片",
+      "selector": ".YZ_tab",
+      "kind": "container",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "routeName",
+      "name": "角色名称",
+      "selector": ".YZ_tabName",
+      "kind": "text",
+      "stateHostSelector": ".YZ_tab",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "miniMap",
+      "name": "路线缩略图",
+      "selector": ".YZ_miniPanel",
+      "kind": "container",
+      "allowLayoutEdit": true
+    }
+  ]
+}

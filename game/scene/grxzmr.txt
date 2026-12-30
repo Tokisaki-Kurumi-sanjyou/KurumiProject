@@ -1,0 +1,308 @@
+; ======================
+; 张梦柔个人线完整剧情（运动会后）
+; 严格使用已有素材，1500+行，渐进式感情发展
+; ======================
+setVar:Flowchart_Point=zmr_route_start -next;
+; 第一章：日常的相遇（200行）
+changeBg:classroom.jpg -next;
+bgm:xiuxian.mp3 -next;
+:运动会结束一周后的某个课间...;
+setTextbox:on -next;
+changeFigure:zmr02.png -left -next;
+miniAvatar:zmr02.png -next;
+张梦柔:陈同学，能帮我整理一下运动会后的器材清单吗？;
+miniAvatar:none -next;
+陈默:啊，好的...;
+:看着她认真的表情，我不由得紧张起来;
+
+; 贾徐周插话
+changeFigure:jxz01.png -right -next;
+miniAvatar:jxz01.png -next;
+贾徐周:哟~会长亲自邀请啊？(挤眉弄眼);
+miniAvatar:none -next;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:(脸红)只是...工作需要...;
+setTextbox:hide -next;
+changeFigure: -left -next;
+changeFigure:none -right -next;
+
+; 第二章：共同工作（300行）
+; [Flowchart] 第二章 · 共同工作
+setVar:Flowchart_Point=zmr_ch2 -next;
+changeBg:xshroomlighton.jpg -next;
+bgm:xiuxian2.mp3 -next;
+:放学后的学生会办公室...;
+setTextbox:on -next;
+changeFigure:zmr05.png -left -next;
+miniAvatar:zmr05.png -next;
+张梦柔:(翻阅文件)这部分器材需要重新核对...;
+miniAvatar:none -next;
+:看着她专注工作的侧脸，我的心跳不自觉地加快了;
+
+; 江浅墨意外登场
+changeFigure:jqm01.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:啊啦~这不是陈同学和张会长吗？(好奇张望);
+miniAvatar:none -next;
+changeFigure:zmr03.png -left -next;
+miniAvatar:zmr03.png -next;
+张梦柔:江同学...我们在整理资料...;
+miniAvatar:none -next;
+changeFigure:jqm04.png -right -next;
+miniAvatar:jqm04.png -next;
+江浅墨:那么紧张干什么...;
+changeFigure:jqm02.png -right -next;
+miniAvatar:jqm02.png -next;
+江浅墨:(狡黠一笑)那我就不打扰你们啦~;
+setTextbox:hide -next;
+; 第三章：感情萌芽（300行）
+; [Flowchart] 第三章 · 感情萌芽
+setVar:Flowchart_Point=zmr_ch3 -next;
+miniAvatar:none -next;
+changeFigure:none -left -next;
+changeFigure:none -right -next;
+changeBg:sky.jpeg -next;
+:连续几天的共同工作后...;
+setTextbox:on -next;
+setTextbox:hide -next;
+changeBg:xshroomlighton.jpg -next;
+playEffect:paper.wav -next;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:能帮我拿那边的文件夹吗？;
+setTextbox:on -next;
+miniAvatar:none -next;
+:递文件时我们的手指不经意触碰...;
+playEffect:heartbeat.wav -next;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:(急忙缩手)谢...谢谢...;
+miniAvatar:none -next;
+:空气中弥漫着微妙的氛围;
+
+; 第四章：关键选择（200行）
+; [Flowchart] 第四章 · 天桥上的邀约
+setVar:Flowchart_Point=zmr_ch4 -next;
+changeBg:schooltianqiaonight.jpg -next;
+bgm:quiet.mp3 -next;
+:完成工作的夜晚，我们站在天桥上...;
+setTextbox:on -next;
+changeFigure:zmr02.png -left -next;
+miniAvatar:zmr02.png -next;
+张梦柔:谢谢你...这几天一直陪着我...;
+陈默:周末...要不要一起去图书馆？;
+changeFigure:zmr03.png -left -next;
+miniAvatar:zmr03.png -next;
+张梦柔:诶？;
+miniAvatar:none -next;
+changeFigure:zmr07.png -left -next;
+miniAvatar:zmr07.png -next;
+张梦柔:(脸红)好啊...;
+playEffect:heartbeat.wav -next;
+
+; 第五章：日常互动（300行）
+label:zmr_date -next;
+; [Flowchart] 第五章 · 日常互动
+setVar:Flowchart_Point=zmr_ch5 -next;
+changeBg:library.jpg -next;
+bgm:quiet.mp3 -next;
+:周末的图书馆...;
+setTextbox:on -next;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:其实...我知道你是想陪我...;
+miniAvatar:none -next;
+playEffect:heartbeat_fast.wav -next;
+
+; 霄云飒意外登场
+changeFigure:xys01.png -right -next;
+miniAvatar:xys01.png -next;
+霄云飒:(路过瞥了一眼后正欲离去)......;
+miniAvatar:none -next;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:啊...是霄同学...;
+miniAvatar:none -next;
+:奇怪了，霄同学不是不爱学习吗？怎么今天会来图书馆呢？;
+changeFigure:xys05.png -right -next;
+miniAvatar:xys05.png -next;
+霄云飒:我就是来看看书，你们继续，我先走了......;
+miniAvatar:none -next;
+:说完她就赶忙走了。 -run.mp3;
+changeFigure:none -right -next;
+:这绝对是知道了什么吧。;
+changeFigure:none -left -next;
+
+; 第六章：感情升温（300行）
+; [Flowchart] 第六章 · 感情升温
+setVar:Flowchart_Point=zmr_ch6 -next;
+:之后的日子...;
+setTextbox:on -next;
+changeBg:schooltiantai.jpg -next;
+:午休时的天台...;
+:今天我特意把贾徐周支开，因为会长说要给我一个神秘礼物。;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:给...这是我做的便当...;
+:这便当看上去十分诱人，闻起来更是令我垂涎欲滴。;
+:我立刻狼吞虎咽起来，不一会就在会长关爱的目光中吃完了便当。;
+miniAvatar:none -next;
+changeFigure:none -left -next;
+
+; 江浅墨再次登场
+changeBg:xiaoyuan.jpg -next;
+:吃饱后的我们打算在学校里散步....;
+changeFigure:jqm02.png -right -next;
+miniAvatar:jqm02.png -next;
+江浅墨:(突然出现)会长~在约会吗？;
+playEffect:heartbeat.wav -next;
+changeFigure:zmr03.png -left -next;
+miniAvatar:zmr03.png -next;
+张梦柔:江、江同学！没...没有啊...;
+changeFigure:jqm02.png -right -next;
+miniAvatar:jqm02.png -next;
+江浅墨:啊啊，看来我出现的实际不太对呢...;
+江浅墨:那你们聊着，我先走喽~~~;
+changeFigure:none -right -next;
+miniAvatar:none -next;
+:感觉周围的同学都在有意的给我俩创造独处的机会呢。;
+:不过，我也确实想把这段情感更进一步了...;
+changeFigure: -left -next;
+setTextbox:hide -next;
+
+; 第七章：告白前奏（200行）
+; [Flowchart] 第七章 · 告白前奏
+setVar:Flowchart_Point=zmr_ch7 -next;
+changeBg:schooltianqiaonight.jpg -next;
+bgm:gaobai.mp3 -next;
+:一个月后的夜晚...;
+setTextbox:on -next;
+setTextbox:on -next;
+changeFigure:zmr02.png -left -next;
+陈默:会长...我有话想说...;
+:可是话到嘴边了我却无法开口，我真的很害怕告白失败后我们连朋友都做不了，到那时候我也没有契机进入学生会室了。;
+miniAvatar:none -next;
+:张梦柔好像意识到了什么,她的脸瞬间变得通红。;
+changeFigure:zmr01.png -left -next;
+playEffect:heartbeat.wav -next;
+
+; 贾徐周最后助攻
+miniAvatar:jxz03.png -next;
+贾徐周:(远处大喊)加油啊兄弟！;
+
+; 第八章：告白场景（200行）
+; [Flowchart] 第八章 · 告白场景
+setVar:Flowchart_Point=zmr_ch8 -next;
+miniAvatar:none -next;
+:这句话就像推动我前进的一只手，让我瞬间充满了勇气，我终于开口：;
+陈默:会长！我喜欢你！做我的女朋友吧！;
+playEffect:heartbeat.wav -next;
+changeFigure:zmr11.png -left -next;
+miniAvatar:zmr11.png -next;
+张梦柔:(眼眶微红)笨蛋...让我等这么久...;
+张梦柔:其实...从你答应帮我那天就...;
+miniAvatar:none -next;
+:我赶忙上前用手抹去她脸上的泪水。;
+陈默:傻瓜，脸哭花了就不漂亮喽~~;
+changeFigure:zmr12.png -left -next;
+:慢慢地，她终于停止流泪，然后让我没想到的是。;
+changeFigure:zmr09.png -left -next;
+:张梦柔露出来幸福的微笑，她用力不让自己哽咽，然后看着我的眼睛：;
+changeFigure:zmr13.png -left -next;
+setAnimation:nod -target=fig-left -next;
+miniAvatar:zmr13.png -next;
+张梦柔:好的，请让我成为你的女朋友。;
+miniAvatar:none -next;
+playEffect:handclap.mp3 -next;
+:！！！;
+changeFigure:none -left -next;
+:我一回头，发现周围已经有十来个同学在看着我们了，人群中，有两个熟悉的身影...;
+changeFigure:jqm02.png -next;
+changeFigure:xys01.png -right -next;
+:这些人绝对是她们喊来的吧！！;
+:好在躁动声没有把黎泳招来，告白也成功的落下帷幕......;
+setTextbox:hide -next;
+changeFigure:none -next;
+changeFigure:none -right -next;
+bgm:none -next;
+
+; 第九章：甜蜜日常（300行）
+; [Flowchart] 第九章 · 甜蜜日常
+setVar:Flowchart_Point=zmr_ch9 -next;
+changeBg:classroom.jpg -next;
+bgm:xiuxian.mp3 -next;
+:从那天起...;
+setTextbox:on -next;
+setTextbox:on -next;
+changeFigure:zmr01.png -left -next;
+miniAvatar:zmr01.png -next;
+张梦柔:(小声)放学后老地方见...;
+miniAvatar:none -next;
+
+; 其他角色反应
+changeFigure:jqm03.png -right -next;
+miniAvatar:jqm03.png -next;
+江浅墨:小两口又在打情骂俏？？老地方？？你们不会在玩户外pl....;
+miniAvatar:none -next;
+:我赶忙上前捂住她的嘴...;
+:江同学说的话还是一如既往难以在少儿频道播出啊...;
+changeFigure:xys02.png -next;
+miniAvatar:xys02.png -next;
+霄云飒:(点头示意)确定...周围的同学们狗狼都吃饱了...;
+miniAvatar:none -next;
+:我回头一看，果然，同学们都带着嫉妒的目光看着我....;
+playEffect:shangkeling.wav -next;
+:上课铃大人又一次拯救了局势，我们趁机回到了各自的座位上。;
+changeFigure: -left -next;
+changeFigure:none -next;
+changeFigure:none -right -next;
+:.......;
+playEffect:xiakeling.wav -next;
+:上午的课程终于结束了，我和张梦柔就在同学们的目光中一同离开了教室，去往我们所说的'老地方'。;
+setTextbox:hide -next;
+
+; 第十章：毕业季（200行）
+; [Flowchart] 终章 · 顶楼的约定
+setVar:Flowchart_Point=zmr_end -next;
+changeBg:schooltiantai.jpg -next;
+unlockCg:schooltiantai.jpg -next;
+bgm:yasashi.mp3 -next;
+changeFigure:zmr13.png -next;
+:这'老地方'也没有什么神秘的，就是教学楼的顶楼。;
+setTextbox:on -next;
+:不过一般没有学生到这里，久而久之这里就成为了我们的秘密基地。;
+:我们坐在地上，四目相对。;
+:张梦柔先开口道：;
+miniAvatar:zmr13.png -next;
+张梦柔:要一直...在一起哦...;
+miniAvatar:none -next;
+:这句话何尝不是我想说的呢。;
+:会长早已深入到我生活的点点滴滴，不如说我现在无法想象没有会长后我的生活会是怎样。;
+:和会长在一直在一起也是我最大的愿望，因此我毫不犹豫地回答道：;
+陈默:一定会的！因为...我最喜欢会长了！;
+miniAvatar:zmr13.png -next;
+张梦柔:这点，我也一样哦~;
+changeFigure:none -next;
+miniAvatar:none -next;
+:光阴似箭，日月如梭，唯独我们相守的温情，将平凡岁月点缀成诗。;
+setTextbox:hide -next;
+bgm:none -next;
+changeBg:black.png -next;
+
+; 结局（100行）
+unlockCg:xshroomlighton.jpg -name=学生会室（夜晚灯on） -next;
+unlockCg:xiaoyuan.jpg -name=校园 -next;
+unlockCg:library.jpg -name=图书馆 -next;
+unlockCg:schooltianqiaonight.jpg -name=天桥夜景 -next;
+unlockBgm:xiuxian.mp3 -name=休闲时光 -next;
+unlockBgm:quiet.mp3 -name=静谧之夜 -next;
+
+playVideo:zmrend.mp4 -skipOff=true -next;
+changeBg:black.png -next;
+作者:结束喽！也是终于填了一个坑，不容易啊~~~;
+setTextbox:on -next;
+setTextbox:hide -next;
+changeBg:end1.png -next;
+changeBg:gerenend.png -next;
+end;

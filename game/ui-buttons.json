@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "groups": {
+    "title": {
+      "group": {
+        "background": "",
+        "border": "",
+        "borderRadius": "",
+        "boxShadow": "",
+        "padding": "",
+        "gap": ""
+      },
+      "buttons": {
+        "start": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "continue": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "options": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "load": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "flowchart": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "extra": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "exit": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        }
+      },
+      "customCss": ""
+    },
+    "bottom": {
+      "group": {
+        "background": "",
+        "border": "",
+        "borderRadius": "",
+        "boxShadow": "",
+        "padding": "",
+        "gap": ""
+      },
+      "buttons": {
+        "hide": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "backlog": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "flowchart": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "replay": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "auto": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "fast": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "quicksave": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "quickload": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "save": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "load": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "options": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "title": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "fullscreen": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "screenshot": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "hideUI": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        }
+      },
+      "customCss": ""
+    },
+    "menu": {
+      "group": {
+        "background": "",
+        "border": "",
+        "borderRadius": "",
+        "boxShadow": "",
+        "padding": "",
+        "gap": ""
+      },
+      "buttons": {
+        "flowchart": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "save": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "load": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "title": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "options": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        },
+        "return": {
+          "background": "",
+          "border": "",
+          "borderRadius": "",
+          "boxShadow": "",
+          "padding": "",
+          "opacity": "",
+          "color": "",
+          "fontSize": "",
+          "letterSpacing": "",
+          "customCss": ""
+        }
+      },
+      "customCss": ""
+    }
+  }
+}

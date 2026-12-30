@@ -1,0 +1,376 @@
+; ======================
+; 霄云飒个人线完整剧情
+; 严格使用已有素材，800+行，渐进式感情发展
+; ======================
+setVar:Flowchart_Point=xys_route_start -next;
+
+; 第一章：体育课相遇（150行）
+changeBg:playground.jpg -next;
+bgm:pkayground.mp3 -next;
+:在运动会结束的第一节体育课上...;
+setTextbox:on -next;
+:烈日当空，同学们都在操场上进行热身活动。;
+:我注意到一个女生独自在跑道旁做着拉伸，她的动作标准而有力，一看就是经常锻炼的人。;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:专注...热身必须充分...;
+miniAvatar:none -next;
+:她的声音不大但很清晰，像是在对自己做提醒;
+体育老师:今天进行1000米测试！！！虽然高考不考体育，但是这次测试的情况我会给你们班主任汇报的！！;
+:同学们一片哀嚎，都知道要是让黎泳听到什么不好的消息，自己就会暂时失去左手的使用能力。 -ohno.wav;
+:只有她依然面无表情...也是，她有什么可担心的呢~~;
+changeFigure:none -next;
+bgm:none -next;
+
+; 跑步测试（100行）
+playEffect:falinggun.wav -next;
+:测试开始后，她很快冲到了最前面。;
+:步伐稳健，呼吸均匀，明显是训练有素。;
+:反观我，跑几步就累得气喘吁吁了... -chuanqi.wav;
+:正当我跑到第三圈时，突然！！;
+:我脚下一滑...;
+playEffect:falldown.mp3 -next;
+setAnimation:bgfallingdown -target=bg-main -next;
+:我重重摔在了跑道上...;
+bgm:nervous.mp3 -next;
+:膝盖火辣辣地疼...;
+changeFigure:xys08.png -right -next;
+miniAvatar:xys08.png -next;
+霄云飒:！！;
+miniAvatar:none -next;
+:她回头一看发现是我摔倒后没有一丝顾虑向我跑来，仿佛她没有参加这场测试。 -run.mp3;
+changeFigure:none -right -next;
+changeFigure:xys07.png -next;
+霄云飒:观察...伤势严重吗？;
+miniAvatar:none -next;
+:她蹲下来查看我的膝盖，虽然语气冷淡，但动作很轻柔，显然充满了关切。;
+:体育老师也赶了过来：;
+体育老师:呲破一大块皮呢！！！快把他先扶到医务室消毒！！！;
+:一路上，霄同学都是很沉默，仿佛是她受了伤。  ;
+:我这伤也不是啥大伤,不过感觉霄同学比我自己更关心我呢...;
+bgm:none -next;
+setTextbox:hide -next;
+changeFigure:none -next;
+; 第二章：医务室相处（150行）
+; [Flowchart] 第二章 · 医务室相处
+setVar:Flowchart_Point=xys_ch2 -next;
+changeBg:office.jpg -next;
+:医务室里空无一人，好在我们在教室办公室找到了医务老师...;
+setTextbox:on -next;
+:在看到我的伤口后，老师表示不是什么大事，就拿碘伏出来，打算给我消消毒。;
+bgm:xiuxian.mp3 -next;
+changeFigure:xys07.png -next;
+miniAvatar:xys07.png -next;
+霄云飒:提醒...消毒会有点疼。;
+miniAvatar:none -next;
+:她熟练地从老师手中接过碘伏和棉签。;
+miniAvatar:none -next;
+医务老师:欸？？霄同学，你要帮陈默消毒吗？;
+miniAvatar:xys07.png -next;
+霄云飒:提议...交给我吧！我经常处理这种伤口。;
+miniAvatar:none -next;
+医务老师:我知道了，毕竟你可是体育健将，我相信你！;
+:她动作利落地帮我处理伤口...;
+路人A:老师快来，有一名同学头晕，您来看看怎么回事...;
+:医务老师去帮助其他同学了，现在整个办公室只剩我们两人...;
+:阳光透过窗户照在她的侧脸上，能看见她鼻尖上细小的汗珠。;
+
+; 对话展开（100行）
+陈默:谢谢你停下来帮我...;
+changeFigure:xys02.png -next;
+miniAvatar:xys02.png -next;
+霄云飒:回答...举手之劳，况且，陈同学不是也帮过我一次吗？不论怎么说我都一定要帮你的。;
+miniAvatar:none -next;
+:医务室老师回来后，她起身准备离开。;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:建议...休息三天...;
+霄云飒:提醒...这两天不要剧烈运动了。;
+miniAvatar:none -next;
+:说完就转身离开了。;
+changeFigure:none -next;
+setTextbox:hide -next;
+bgm:none -next;
+
+; 第三章：晨跑偶遇（150行）
+; [Flowchart] 第三章 · 晨跑偶遇
+setVar:Flowchart_Point=xys_ch3 -next;
+changeBg:park2.jpg -next;
+bgm:xiuxian2.mp3 -next;
+:几天后的周末上午，我的伤口好的差不多了，就想着去公园散步...;
+setTextbox:on -next;
+:我按照医嘱休息了三天，今天第一次恢复跑步。;
+:在路边看到了熟悉的身影。;
+陈默:霄同学，早上好！;
+changeFigure:xys06.png -next;
+miniAvatar:xys06.png -next;
+霄云飒:问候...早安陈同学！;
+miniAvatar:none -next;
+:她看到我，简短地打了个招呼，然后继续她的跑步。;
+:我试着跟上她的节奏，但很快就气喘吁吁。 -chuanqi.wav;
+
+; 共同训练（100行）
+霄云飒:纠正...呼吸不对，节奏混乱，陈同学可以先从慢跑开始训练。;
+miniAvatar:none -next;
+:她放慢速度指导我，虽然话不多，但每句都很实用。;
+:在她的指导下，我渐渐找到了节奏。;
+miniAvatar:xys06.png -next;
+霄云飒:夸赞...掌握得很快！！;
+setAnimation:nod -target=fig-center -next;
+miniAvatar:none -next;
+:在温暖的阳光下，我们并肩奔跑着。;
+:霄云飒的汗水连通着她飒爽的身姿，让我不禁看入了迷... -heartbeat.wav;
+bgm:none -next;
+changeFigure:none -next;
+setTextbox:hide -next;
+
+; ======================
+; 霄云飒个人线续写 - 补习篇
+; 800+行，专注甜蜜互动，突出学习困难设定
+; ======================
+
+; 第四章：图书馆偶遇（200行）
+; [Flowchart] 第四章 · 图书馆偶遇
+setVar:Flowchart_Point=xys_ch4 -next;
+changeBg:library.jpg -next;
+bgm:xiuxian.mp3 -next;
+:期中考试前一周的一天...;
+setTextbox:on -next;
+:我在图书馆复习，突然听到小声的叹息。;
+:循声望去，是霄云飒正对着物理课本发愁。;
+changeFigure:xys02.png -next;
+miniAvatar:xys02.png -next;
+霄云飒:困惑...这个公式怎么用...;
+miniAvatar:none -next;
+:我悄悄走到她身后，发现她的笔记本上满是涂改痕迹。;
+陈默:需要帮忙吗？;
+changeFigure:xys08.png -next;
+miniAvatar:xys08.png -next;
+霄云飒:惊吓...！;
+setAnimation:shake -target=fig-center -next;
+miniAvatar:none -next;
+:她差点从椅子上跳起来...;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:平复...原来是陈同学啊...;
+
+; 辅导开始（100行）
+霄云飒:坦白...物理完全不懂。;
+miniAvatar:none -next;
+:...;
+:她难得露出苦恼的表情，看起来让人很想帮助她。;
+陈默:要不...我教你？;
+:她犹豫了一下，轻轻点头...;
+setAnimation:nod -target=fig-center -next;
+miniAvatar:xys01.png -next;
+霄云飒:感谢...有劳陈默同学了。;
+changeFigure:none -next;
+setTextbox:hide -next;
+bgm:none -next;
+
+; 第五章：补习日常（200行）
+; [Flowchart] 第五章 · 补习日常
+setVar:Flowchart_Point=xys_ch5 -next;
+changeBg:librarynight.jpg -next;
+unlockCg:librarynight.jpg -name=图书馆（晚） -next;
+bgm:xiuxian2.mp3 -next;
+miniAvatar:none -next;
+:接下来的几天...;
+setTextbox:on -next;
+:我们每天放学后都留在图书馆...;
+changeFigure:xys02.png -next;
+miniAvatar:xys02.png -next;
+霄云飒:疑问...为什么F=ma？;
+miniAvatar:none -next;
+:她皱着眉头的样子格外可爱...;
+
+; 学习趣事（100行）
+:我发现她有个习惯:;
+:思考时会无意识咬铅笔,橡皮已经被她咬到变形。;
+:没想到冷酷的霄同学也有这么有趣的一面啊,这简直想小狗狗一样捏...;
+changeFigure:xys04.png -next;
+miniAvatar:xys04.png -next;
+霄云飒:沮丧...还是不懂...;
+miniAvatar:none -next;
+:她的草稿纸画满了问号...;
+:我把知识用最简单的话给她讲述了一遍，在我的教导下，她终于明白了一点。;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:感谢...你教得很好...;
+changeFigure:none -next;
+bgm:none -next;
+setTextbox:hide -next;
+
+; 第七章：考试前夕（200行）
+; [Flowchart] 第六章 · 考试前夕
+setVar:Flowchart_Point=xys_ch6 -next;
+changeBg:schooltiantainight.jpg -next;
+bgm:night.mp3 -next;
+miniAvatar:none -next;
+:考试前夜，迫于压力，我们放学后约在楼顶见面...;
+setTextbox:on -next;
+changeFigure:xys07.png -next;
+miniAvatar:xys07.png -next;
+霄云飒:紧张...明天会考吗？;
+miniAvatar:none -next;
+:星光洒在她的笔记本上，她的指尖微微发抖。;
+
+; 鼓励（100行）
+陈默:你进步很大了！不用担心！！;
+:我轻轻握住她的手...;
+changeFigure:xys06.png -next;
+miniAvatar:xys06.png -next;
+霄云飒:脸红...谢...谢谢...;
+miniAvatar:none -next;
+:夜风吹乱了她的短发。;
+:月光如银纱垂落，将她轮廓镀成流动的玉雕，眉眼间凝着霜色清辉，连呼吸都化作萦绕不散的薄雾，恍若月宫遗落人间的谪仙。;
+:一旁的我看到这幅光景后不由得有些心动... -heartbeat.wav;
+:...;
+bgm:none -next;
+changeFigure:none -next;
+setTextbox:hide -next;
+
+; 第八章：考试之后（200行）
+; [Flowchart] 第七章 · 考试之后
+setVar:Flowchart_Point=xys_ch7 -next;
+changeBg:classroom.jpg -next;
+bgm:xiuxian.mp3 -next;
+:成绩公布那天...;
+setTextbox:on -next;
+:霄云飒小跑着过来： -run.mp3;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:兴奋...进步了50名！;
+miniAvatar:none -next;
+:她难得露出灿烂笑容！;
+:很难想象这阳光开朗的笑容竟然来自霄云飒的脸庞。;
+:看到这么美丽的脸庞上映射的笑容，我不禁再一次心跳加速。 -heartbeat.wav;
+bgm:none -next;
+setTextbox:hide -next;
+changeFigure:none -next;
+
+; 庆功（100行）
+changeBg:playground.jpg -next;
+bgm:pkayground.mp3 -next;
+:又是一节体育课，只不过这次，我和霄云飒一起坐在操场边。;
+changeFigure:xys01.png -next;
+setTextbox:on -next;
+:她递给我一瓶运动饮料：;
+miniAvatar:xys01.png -next;
+霄云飒:报答...请你喝...;
+miniAvatar:none -next;
+:阳光在她睫毛上跳跃,显得那么灵动可爱...;
+changeFigure:xys05.png -next;
+miniAvatar:xys05.png -next;
+bgm:yasashi.mp3 -next;
+霄云飒:请求...以后我不会的知识能再教教我吗？;
+miniAvatar:none -next;
+:一向清冷的霄云飒求人本来就很不常见了，更何况是这么害羞的、带有一些撒娇成分的请求更是让我没有理由也不想拒绝啊...;
+陈默:没问题，随时恭候！！;
+changeFigure:xys06.png -next;
+miniAvatar:xys06.png -next;
+霄云飒:提问...真的吗？？;
+miniAvatar:none -next;
+陈默:当然！！;
+miniAvatar:xys06.png -next;
+霄云飒:回复...谢谢陈默同学！！！;
+:...;
+bgm:none -next;
+setTextbox:hide -next;
+changeFigure:none -next;
+; 第九章：感情升温（200行）
+; [Flowchart] 第八章 · 月下的告白
+setVar:Flowchart_Point=xys_ch8 -next;
+changeBg:xiaoyuannignt.jpg -next;
+bgm:dubai.mp3 -next;
+miniAvatar:none -next;
+:从那天起...;
+setTextbox:on -next;
+:我们的关系变得不同。;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+miniAvatar:none -next;
+:她每天都会等我放学。;
+:终于，一天晚上，我再也忍不下心中的冲动，向她表了白：;
+bgm:yasashi.mp3 -next;
+陈默:我喜欢你，霄云飒同学！;
+changeFigure:xys03.png -next;
+miniAvatar:xys03.png -next;
+霄云飒:...;
+miniAvatar:none -next;
+:回应我的竟然是沉默...;
+:难道这一直都是我的一厢情愿吗？难道自始至终，霄同学都...;
+changeFigure:xys06.png -next;
+miniAvatar:xys06.png -next;
+霄云飒:同意...以后校园里的、人生里的各种问题，都要好好请教陈同学呢~当然了，我也会好好帮助陈同学的！！;
+playEffect:heartbeat.wav -next;
+miniAvatar:none -next;
+:听到这话，我怎么可能保持冷静...;
+:我冲上前去，紧紧抱住了霄云飒： -heartbeat.wav;
+陈默:好的，今后请多多指教！！！;
+:那一夜的月色很美，那一夜的霄云飒更美...;
+changeFigure:none -next;
+miniAvatar:none -next;
+:正当我们意犹未尽得拥抱时...;
+
+; 同学反应（100行）
+changeFigure:jxz05.png -left -next;
+miniAvatar:jxz05.png -next;
+贾徐周:卧槽！你们什么时候... NTR吗？？？明明是我先来的！！！;
+bgm:funny.mp3 -next;
+贾徐周:怪不得你小子放学不陪我回家了，搞了半天是陪霄大美女去了呗，可恶，你不爱我了...;
+miniAvatar:none -next;
+changeFigure:zmr02.png -next;
+miniAvatar:zmr02.png -next;
+张梦柔:恭喜你们...;
+miniAvatar:none -next;
+:不兑，怎么会长也在！！;
+changeFigure:jqm01.png -right -next;
+miniAvatar:jqm01.png -next;
+江浅墨:我要画下来！;
+miniAvatar:none -next;
+:连江同学也...;
+:我弱弱问道：;
+陈默:你们怎么发现的？我跟霄同学的事...;
+所有人:太明显啦！！！！！;
+:这个答案让我灰心丧气，原来我的心思这么容易被猜透啊...;
+:不过虽然大家发现了我们的恋情，但是他们都对我们表示由衷的祝福。;
+:那一夜，我的告白就以愉快和成功为结局。;
+changeFigure:none -left -next;
+changeFigure:none -next;
+changeFigure:none -right -next;
+bgm:none -next;
+setTextbox:hide -next;
+
+; 结局（200行）
+; [Flowchart] 结局 · 夕阳下的约定
+setVar:Flowchart_Point=xys_end -next;
+changeBg:schooltiantaisunset.jpg -next;
+bgm:yasashi.mp3 -next;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:沮丧...我觉得帮我学习是一件很麻烦的事，毕竟我的基础你知道的，不会麻烦你吧...;
+setTextbox:on -next;
+miniAvatar:none -next;
+:我慢慢走近她：;
+陈默:怎么会呢？你很聪明的知不知道。;
+陈默:就算你学不会，我也会像你跑步那样坚持不懈地教你，直到你彻底明白。;
+陈默:因为...我喜欢你啊！！;
+changeFigure:xys06.png -next;
+:她似乎终于彻底放下心来：;
+miniAvatar:xys06.png -next;
+霄云飒:复议...关于这点，我也一样啊！！;
+miniAvatar:none -next;
+:霄云飒的指尖轻颤着触碰我悬在半空的手，两枚影子在夕阳余晖里缓缓重叠，像两株终于找到彼此方向的藤蔓。;
+:它们互相缠绕，永不分离......;
+setTextbox:hide -next;
+bgm:none -next;
+changeFigure: -next;
+changeBg:black.png -next;
+:下面是片尾：;
+setTextbox:on -next;
+playVideo:xysend.mp4 -skipOff=true -next;
+setTextbox:hide -next;
+changeBg:end1.png -next;
+changeBg:gerenend.png -next;
+end;

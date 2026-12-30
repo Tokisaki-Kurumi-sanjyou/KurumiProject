@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "skippable": true,
+  "fade": 500,
+  "items": [
+    {
+      "type": "video",
+      "src": "video/startup-logo.mp4"
+    },
+    {
+      "type": "image",
+      "src": "background/startup-disclaimer.png",
+      "duration": 3000
+    }
+  ]
+}

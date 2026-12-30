@@ -1,0 +1,65 @@
+[
+  {
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "blur": 0,
+    "scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "duration": 0
+  },
+  {
+    "brightness": 0.9,
+    "contrast": 0.95,
+    "blur": 3,
+    "scale": {
+      "x": 0.98,
+      "y": 0.98
+    },
+    "duration": 800
+  },
+  {
+    "brightness": 0.7,
+    "contrast": 0.9,
+    "blur": 8,
+    "scale": {
+      "x": 0.92,
+      "y": 0.92
+    },
+    "duration": 1000
+  },
+  {
+    "brightness": 0.5,
+    "contrast": 0.85,
+    "blur": 15,
+    "scale": {
+      "x": 0.85,
+      "y": 0.85
+    },
+    "gamma": 0.7,
+    "duration": 1200
+  },
+  {
+    "brightness": 0.4,
+    "contrast": 0.8,
+    "blur": 20,
+    "scale": {
+      "x": 0.78,
+      "y": 0.78
+    },
+    "gamma": 0.6,
+    "duration": 1500
+  },
+  {
+    "brightness": 0.35,
+    "contrast": 0.75,
+    "blur": 25,
+    "scale": {
+      "x": 0.75,
+      "y": 0.75
+    },
+    "gamma": 0.5,
+    "duration": 0
+  }
+]

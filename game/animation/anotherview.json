@@ -1,0 +1,47 @@
+[
+  {
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "scale": {
+      "x": 1.0,
+      "y": 0.9
+    },
+    "colorRed": 0,
+    "colorGreen": 0,
+    "colorBlue": 0,
+    "alpha": 0,
+    "duration": 0
+  },
+  {
+    "position": {
+      "x": 0,
+      "y": -50
+    },
+    "scale": {
+      "x": 1.0,
+      "y": 0.9
+    },
+    "colorRed": 30,
+    "colorGreen": 30,
+    "colorBlue": 30,
+    "alpha": 1,
+    "duration": 500
+  },
+  {
+    "position": {
+      "x": 0,
+      "y": -45
+    },
+    "scale": {
+      "x": 1.0,
+      "y": 0.9
+    },
+    "colorRed": 50,
+    "colorGreen": 50,
+    "colorBlue": 50,
+    "alpha": 1,
+    "duration": 300
+  }
+]

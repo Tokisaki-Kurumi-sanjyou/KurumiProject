@@ -1,0 +1,1638 @@
+/* ==========================================================================
+ * WebGAL Flowchart — "Lumière" route map
+ * Palette, geometry and typography are driven by CSS variables on .YFlow_screen
+ * so game authors can theme it from flowchart-config.json.
+ * ========================================================================== */
+
+.YFlow_screen {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2560px;
+  height: 1440px;
+  z-index: 15;
+  box-sizing: border-box;
+  padding-bottom: 144px; /* room for WebGAL's menu bottom bar */
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--yf-text);
+  font-family: var(--yf-font, "WebgalUI", "Microsoft YaHei", sans-serif);
+  background:
+    radial-gradient(1200px 820px at 82% 4%, rgba(255, 181, 72, 0.20), transparent 62%),
+    radial-gradient(1040px 760px at 6% 96%, rgba(66, 140, 255, 0.20), transparent 64%),
+    linear-gradient(150deg, #081326 0%, #0c1e3a 55%, #07101f 100%);
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.YFlow_screen *,
+.YFlow_screen *::before,
+.YFlow_screen *::after {
+  box-sizing: border-box;
+}
+
+.YFlow_screen.has-grid::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.085) 1.4px, transparent 1.5px),
+    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 44px 44px, 176px 176px, 176px 176px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.92));
+}
+
+.YFlow_bgImage {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: saturate(0.95);
+  transform: scale(1.02);
+}
+
+.YFlow_aurora {
+  position: absolute;
+  z-index: -1;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.YFlow_auroraOne {
+  width: 760px;
+  height: 760px;
+  right: 340px;
+  top: -300px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--yf-accent) 52%, transparent), transparent 68%);
+  animation: yf_floatA 16s ease-in-out infinite alternate;
+}
+
+.YFlow_auroraTwo {
+  width: 680px;
+  height: 680px;
+  left: 460px;
+  bottom: -260px;
+  background: radial-gradient(circle, rgba(74, 139, 255, 0.5), transparent 68%);
+  animation: yf_floatB 19s ease-in-out infinite alternate;
+}
+
+@keyframes yf_floatA {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(-70px, 50px, 0) scale(1.08); }
+}
+
+@keyframes yf_floatB {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(40px, -46px, 0) scale(1.06); }
+}
+
+@keyframes yf_fadeUp {
+  from { opacity: 0; transform: translate3d(0, 22px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes yf_shake {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-9px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-6px); }
+  80% { transform: translateX(4px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes yf_pulse {
+  0%, 100% { opacity: 0.45; transform: scale(0.86); }
+  50% { opacity: 1; transform: scale(1.14); }
+}
+
+@keyframes yf_nodeIn {
+  from { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.98); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+/* ---------------------------------- Header --------------------------------- */
+
+.YFlow_header {
+  position: relative;
+  z-index: 2;
+  height: 156px;
+  padding: 24px 54px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex: 0 0 auto;
+}
+
+.YFlow_brand {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-width: 0;
+}
+
+.YFlow_brandMark {
+  width: 82px;
+  height: 82px;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1b1303;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ffe58f 0%, var(--yf-accent) 48%, var(--yf-accent-2) 100%);
+  box-shadow:
+    0 14px 32px color-mix(in srgb, var(--yf-accent) 28%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  transform: rotate(-4deg);
+}
+
+.YFlow_brandMark .YFlow_icon {
+  transform: rotate(4deg);
+}
+
+.YFlow_brandTitle {
+  font-family: var(--yf-title-font);
+  font-size: 50px;
+  line-height: 1.05;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  background: linear-gradient(105deg, #fff 12%, #ffe7aa 55%, var(--yf-accent) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.28));
+}
+
+.YFlow_brandSub {
+  margin-top: 7px;
+  padding-left: 4px;
+  font-family: var(--yf-title-font);
+  font-size: 20px;
+  font-style: italic;
+  letter-spacing: 0.22em;
+  color: color-mix(in srgb, var(--yf-accent) 84%, #fff);
+  opacity: 0.9;
+}
+
+.YFlow_headerCenter {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -38%);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: var(--yf-muted);
+  white-space: nowrap;
+}
+
+.YFlow_headerLine {
+  display: block;
+  width: 76px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38));
+}
+
+.YFlow_headerLine:last-child {
+  transform: scaleX(-1);
+}
+
+.YFlow_headerSub {
+  font-size: 21px;
+  letter-spacing: 0.52em;
+  padding-left: 0.52em;
+  text-transform: uppercase;
+}
+
+.YFlow_headerMeta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.YFlow_headerPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  padding: 0 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(7, 16, 32, 0.46);
+  color: var(--yf-text);
+  font-size: 18px;
+  letter-spacing: 0.08em;
+  backdrop-filter: blur(14px);
+  white-space: nowrap;
+}
+
+.YFlow_headerPill--quiet {
+  color: var(--yf-muted);
+}
+
+.YFlow_dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--yf-accent);
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--yf-accent) 15%, transparent);
+  animation: yf_pulse 2.2s ease-in-out infinite;
+}
+
+/* ----------------------------------- Body ---------------------------------- */
+
+.YFlow_body {
+  position: relative;
+  z-index: 2;
+  height: calc(100% - 156px);
+  padding: 10px 54px 28px;
+  display: grid;
+  grid-template-columns: 460px minmax(0, 1fr) 448px;
+  gap: 32px;
+  min-height: 0;
+}
+
+/* ------------------------------ Left detail panel -------------------------- */
+
+.YFlow_detailPanel {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  padding: 34px 34px 30px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  background:
+    linear-gradient(150deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.015)),
+    var(--yf-panel);
+  box-shadow:
+    0 30px 70px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(24px);
+  display: flex;
+  flex-direction: column;
+  animation: yf_fadeUp 0.5s ease both;
+}
+
+.YFlow_panelGlow {
+  position: absolute;
+  right: -160px;
+  top: -170px;
+  width: 460px;
+  height: 460px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--yf-route-accent) 26%, transparent), transparent 67%);
+  pointer-events: none;
+}
+
+.YFlow_detailKicker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 17px;
+  letter-spacing: 0.34em;
+  color: var(--yf-muted);
+  text-transform: uppercase;
+}
+
+.YFlow_detailKickerLine {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.22), transparent);
+}
+
+.YFlow_nodeDetail {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding-top: 28px;
+  animation: yf_fadeUp 0.28s ease both;
+}
+
+.YFlow_detailIcon {
+  width: 94px;
+  height: 94px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 28px;
+  color: #0b1526;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--type-color, var(--yf-route-accent)) 92%, #fff), var(--type-color, var(--yf-route-accent)));
+  box-shadow: 0 18px 40px color-mix(in srgb, var(--type-color, var(--yf-route-accent)) 27%, transparent);
+  margin-bottom: 26px;
+}
+
+.YFlow_detailIcon.is-locked {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--yf-muted);
+  box-shadow: none;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.YFlow_type--root { --type-color: #8fe3c2; }
+.YFlow_type--chapter { --type-color: var(--yf-accent); }
+.YFlow_type--branch { --type-color: #ffab73; }
+.YFlow_type--ending { --type-color: #ff8fb4; }
+.YFlow_type--event { --type-color: #87b9ff; }
+
+.YFlow_detailBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.YFlow_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--yf-muted);
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.YFlow_badge--type {
+  color: color-mix(in srgb, var(--yf-route-accent) 80%, #fff);
+  border-color: color-mix(in srgb, var(--yf-route-accent) 38%, transparent);
+  background: color-mix(in srgb, var(--yf-route-accent) 12%, transparent);
+}
+
+.YFlow_badge--key {
+  color: #1b1303;
+  border-color: transparent;
+  background: linear-gradient(135deg, #ffe58f, var(--yf-accent));
+  font-weight: 600;
+}
+
+.YFlow_badge--unlocked {
+  color: #a6f5d6;
+  border-color: rgba(102, 223, 182, 0.32);
+  background: rgba(67, 197, 154, 0.12);
+}
+
+.YFlow_badge--locked {
+  color: var(--yf-muted);
+}
+
+.YFlow_badge--quiet {
+  color: var(--yf-muted);
+}
+
+.YFlow_detailTitle {
+  margin: 0;
+  font-family: var(--yf-title-font);
+  font-size: 42px;
+  line-height: 1.28;
+  letter-spacing: 0.03em;
+  color: var(--yf-text);
+  overflow-wrap: anywhere;
+}
+
+.YFlow_detailScene {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--yf-muted);
+  font-size: 18px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.YFlow_detailSceneLabel {
+  flex: 0 0 auto;
+  padding: 5px 9px;
+  border-radius: 7px;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  color: var(--yf-route-accent);
+  background: color-mix(in srgb, var(--yf-route-accent) 10%, transparent);
+}
+
+.YFlow_detailDesc {
+  margin: 24px 0 0;
+  font-size: 23px;
+  line-height: 1.85;
+  color: color-mix(in srgb, var(--yf-text) 78%, var(--yf-muted));
+  overflow-wrap: anywhere;
+}
+
+.YFlow_keyNote {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 26px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--yf-accent) 34%, transparent);
+  background: color-mix(in srgb, var(--yf-accent) 10%, transparent);
+  color: color-mix(in srgb, var(--yf-accent) 82%, #fff);
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.YFlow_keyNote .YFlow_icon {
+  flex: 0 0 auto;
+  margin-top: 3px;
+}
+
+.YFlow_detailJumpHint {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 30px;
+  color: var(--yf-muted);
+  font-size: 19px;
+  letter-spacing: 0.04em;
+}
+
+.YFlow_mouseGlyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #0b1526;
+  background: var(--yf-route-accent);
+}
+
+.YFlow_routeOverview {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  padding-top: 26px;
+  animation: yf_fadeUp 0.35s ease both;
+}
+
+.YFlow_overviewTop {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.YFlow_ring {
+  position: relative;
+  width: 152px;
+  height: 152px;
+  flex: 0 0 auto;
+}
+
+.YFlow_ring svg {
+  display: block;
+  overflow: visible;
+}
+
+.YFlow_ringText {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.YFlow_ringText strong {
+  font-family: var(--yf-title-font);
+  font-size: 45px;
+  letter-spacing: -0.02em;
+}
+
+.YFlow_ringText span {
+  margin-top: 7px;
+  font-size: 17px;
+  color: var(--yf-muted);
+}
+
+.YFlow_overviewNumbers {
+  min-width: 0;
+}
+
+.YFlow_overviewPercent {
+  font-family: var(--yf-title-font);
+  font-size: 68px;
+  line-height: 1;
+  color: var(--yf-text);
+  letter-spacing: -0.04em;
+}
+
+.YFlow_overviewPercent small {
+  font-size: 28px;
+  color: var(--yf-muted);
+  margin-left: 4px;
+}
+
+.YFlow_overviewCap {
+  margin-top: 8px;
+  font-size: 15px;
+  letter-spacing: 0.24em;
+  color: var(--yf-muted);
+}
+
+.YFlow_routeTitle {
+  margin: 42px 0 0;
+  font-family: var(--yf-title-font);
+  font-size: 48px;
+  line-height: 1.22;
+  letter-spacing: 0.03em;
+  overflow-wrap: anywhere;
+}
+
+.YFlow_routeChipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.YFlow_routeDescription {
+  margin: 28px 0 0;
+  font-size: 22px;
+  line-height: 1.86;
+  color: color-mix(in srgb, var(--yf-text) 76%, var(--yf-muted));
+  overflow-wrap: anywhere;
+}
+
+.YFlow_statGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.YFlow_statCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 18px 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--yf-route-accent);
+}
+
+.YFlow_statCard > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.YFlow_statCard strong {
+  font-family: var(--yf-title-font);
+  font-size: 36px;
+  line-height: 1.1;
+  color: var(--yf-text);
+  font-weight: 600;
+}
+
+.YFlow_statCard strong small {
+  font-size: 20px;
+  color: var(--yf-muted);
+  font-weight: 400;
+}
+
+.YFlow_statCard span {
+  margin-top: 5px;
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  color: var(--yf-muted);
+  white-space: nowrap;
+}
+
+.YFlow_legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: auto;
+  padding-top: 36px;
+  padding-bottom: 18px;
+  color: var(--yf-muted);
+  font-size: 17px;
+}
+
+.YFlow_legendItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.YFlow_legendNode {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 16px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.YFlow_legendNode.is-unlocked {
+  border-color: var(--yf-route-accent);
+  background: color-mix(in srgb, var(--yf-route-accent) 26%, transparent);
+}
+
+.YFlow_legendNode.is-locked {
+  border-style: dashed;
+}
+
+.YFlow_legendNode.is-key {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  color: #1b1303;
+  border-color: transparent;
+  background: var(--yf-accent);
+}
+
+.YFlow_overviewHint {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(0, 0, 0, 0.16);
+  color: var(--yf-muted);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* --------------------------------- Map area -------------------------------- */
+
+.YFlow_mapArea {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background:
+    radial-gradient(900px 600px at 68% 0%, color-mix(in srgb, var(--yf-route-accent) 9%, transparent), transparent 72%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012)),
+    var(--yf-panel-soft);
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(26px);
+  animation: yf_fadeUp 0.55s 0.04s ease both;
+}
+
+.YFlow_mapTop {
+  flex: 0 0 auto;
+  height: 100px;
+  padding: 0 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.YFlow_mapTitle {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  font-family: var(--yf-title-font);
+  font-size: 33px;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.YFlow_mapAccent {
+  flex: 0 0 auto;
+  width: 8px;
+  height: 34px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--yf-route-accent), color-mix(in srgb, var(--yf-route-accent) 30%, transparent));
+  box-shadow: 0 0 18px color-mix(in srgb, var(--yf-route-accent) 44%, transparent);
+}
+
+.YFlow_mapKind {
+  flex: 0 0 auto;
+  font-family: var(--yf-font);
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  color: var(--yf-muted);
+  padding: 6px 10px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.YFlow_mapTools {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 0 0 auto;
+}
+
+.YFlow_mapToolHint {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--yf-muted);
+  font-size: 17px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.YFlow_iconButton {
+  width: 50px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--yf-text);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.YFlow_iconButton:hover {
+  background: color-mix(in srgb, var(--yf-route-accent) 16%, transparent);
+  border-color: color-mix(in srgb, var(--yf-route-accent) 48%, transparent);
+  transform: translateY(-2px);
+}
+
+.YFlow_arrowUp {
+  transform: rotate(180deg);
+}
+
+.YFlow_canvas {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  cursor: grab;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--yf-route-accent) 44%, transparent) transparent;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--yf-route-accent) 7%, transparent), transparent 63%);
+}
+
+.YFlow_canvas.is-dragging {
+  cursor: grabbing;
+}
+
+.YFlow_canvas::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+.YFlow_canvas::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.YFlow_canvas::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+  background-color: color-mix(in srgb, var(--yf-route-accent) 36%, transparent);
+}
+
+.YFlow_chartCanvas {
+  position: relative;
+  margin: 12px auto 28px;
+}
+
+.YFlow_edges {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.YFlow_edge {
+  fill: none;
+  stroke: rgba(162, 181, 208, 0.36);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 9 11;
+  transition: stroke 0.25s;
+}
+
+.YFlow_edge.is-unlocked {
+  stroke: var(--yf-route-accent);
+  stroke-width: 4;
+  stroke-dasharray: none;
+  filter: drop-shadow(0 0 7px color-mix(in srgb, var(--yf-route-accent) 55%, transparent));
+}
+
+/* ----------------------------------- Node ---------------------------------- */
+
+.YFlow_node {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 22px 0 0;
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--yf-node-radius, 13px);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.012)),
+    rgba(7, 18, 36, 0.88);
+  color: var(--yf-text);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow:
+    0 18px 36px rgba(0, 0, 0, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s, background 0.2s;
+  animation: yf_nodeIn 0.4s ease;
+}
+
+.YFlow_node.is-unlocked {
+  border-color: color-mix(in srgb, var(--yf-route-accent) 34%, rgba(255, 255, 255, 0.18));
+}
+
+.YFlow_node.is-unlocked:hover,
+.YFlow_node.is-unlocked.is-hovered,
+.YFlow_node.is-unlocked:focus-visible {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--yf-route-accent) 76%, #fff);
+  box-shadow:
+    0 22px 46px rgba(0, 0, 0, 0.38),
+    0 0 0 4px color-mix(in srgb, var(--yf-route-accent) 13%, transparent),
+    0 0 34px color-mix(in srgb, var(--yf-route-accent) 22%, transparent);
+  outline: none;
+}
+
+.YFlow_node.is-locked {
+  cursor: not-allowed;
+  border-style: dashed;
+  border-color: rgba(168, 188, 216, 0.22);
+  background: rgba(6, 15, 30, 0.58);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.2);
+  opacity: 0.76;
+}
+
+.YFlow_node.is-key {
+  border-color: color-mix(in srgb, var(--yf-accent) 46%, rgba(255, 255, 255, 0.16));
+}
+
+.YFlow_node.is-key.is-unlocked {
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--yf-accent) 12%, transparent), rgba(255, 255, 255, 0.012)),
+    rgba(9, 20, 38, 0.92);
+}
+
+.YFlow_node.is-shaking {
+  animation: yf_shake 0.42s ease;
+}
+
+.YFlow_nodeRail {
+  align-self: stretch;
+  width: 9px;
+  flex: 0 0 auto;
+  background: linear-gradient(180deg, var(--type-color), color-mix(in srgb, var(--type-color) 30%, transparent));
+  opacity: 0.92;
+}
+
+.YFlow_node.is-locked .YFlow_nodeRail {
+  background: rgba(159, 178, 203, 0.24);
+}
+
+.YFlow_nodeIcon {
+  flex: 0 0 auto;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  color: var(--type-color);
+  background: color-mix(in srgb, var(--type-color) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--type-color) 22%, transparent);
+}
+
+.YFlow_node.is-locked .YFlow_nodeIcon {
+  color: var(--yf-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+.YFlow_nodeContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  flex: 1;
+  gap: 4px;
+}
+
+.YFlow_nodeMeta {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  height: 23px;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  color: var(--yf-muted);
+  white-space: nowrap;
+}
+
+.YFlow_nodeType {
+  color: color-mix(in srgb, var(--type-color) 70%, #fff);
+}
+
+.YFlow_node.is-locked .YFlow_nodeType {
+  color: var(--yf-muted);
+}
+
+.YFlow_nodeKey {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 23px;
+  padding: 0 8px;
+  border-radius: 999px;
+  color: #1b1303;
+  background: linear-gradient(135deg, #ffe58f, var(--yf-accent));
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+.YFlow_nodeUnlockedDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--yf-route-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--yf-route-accent) 13%, transparent);
+}
+
+.YFlow_nodeLockedTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--yf-muted);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.YFlow_nodeLabel {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 27px;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--yf-text);
+}
+
+.YFlow_node.is-locked .YFlow_nodeLabel {
+  color: color-mix(in srgb, var(--yf-text) 54%, var(--yf-muted));
+  font-weight: 500;
+}
+
+.YFlow_nodeScene {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: var(--yf-muted);
+  opacity: 0.85;
+}
+
+.YFlow_nodeArrow {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: color-mix(in srgb, var(--yf-route-accent) 84%, #fff);
+  opacity: 0.45;
+  transform: rotate(180deg);
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.YFlow_node.is-unlocked:hover .YFlow_nodeArrow,
+.YFlow_node.is-unlocked.is-hovered .YFlow_nodeArrow {
+  opacity: 1;
+  transform: rotate(180deg) translateY(2px);
+}
+
+.YFlow_mapEmpty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  text-align: center;
+  color: var(--yf-muted);
+}
+
+.YFlow_mapEmptyIcon {
+  width: 112px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 34px;
+  color: var(--yf-route-accent);
+  background: color-mix(in srgb, var(--yf-route-accent) 9%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--yf-route-accent) 36%, transparent);
+  margin-bottom: 30px;
+}
+
+.YFlow_mapEmptyTitle {
+  font-family: var(--yf-title-font);
+  font-size: 38px;
+  letter-spacing: 0.06em;
+  color: var(--yf-text);
+}
+
+.YFlow_mapEmptyText {
+  margin-top: 16px;
+  max-width: 720px;
+  font-size: 22px;
+  line-height: 1.8;
+}
+
+/* -------------------------------- Route rail ------------------------------- */
+
+.YFlow_routeRail {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 12px 4px 6px 0;
+  animation: yf_fadeUp 0.55s 0.08s ease both;
+}
+
+.YFlow_railHeader {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 8px 8px 24px;
+}
+
+.YFlow_railKicker {
+  font-size: 15px;
+  letter-spacing: 0.28em;
+  color: var(--yf-muted);
+}
+
+.YFlow_railTitle {
+  margin-top: 8px;
+  font-family: var(--yf-title-font);
+  font-size: 40px;
+  letter-spacing: 0.08em;
+  color: var(--yf-text);
+}
+
+.YFlow_railCount {
+  font-family: var(--yf-title-font);
+  font-size: 42px;
+  line-height: 1;
+  color: var(--yf-accent);
+  white-space: nowrap;
+}
+
+.YFlow_railCount small {
+  font-family: var(--yf-font);
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: var(--yf-muted);
+}
+
+.YFlow_routeList {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 4px 6px 10px 0;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--yf-accent) 36%, transparent) transparent;
+}
+
+.YFlow_routeList::-webkit-scrollbar {
+  width: 9px;
+}
+
+.YFlow_routeList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.YFlow_routeList::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+  background-color: color-mix(in srgb, var(--yf-accent) 30%, transparent);
+}
+
+.YFlow_routeCard {
+  position: relative;
+  width: 100%;
+  min-height: 164px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 16px 14px 14px;
+  margin-bottom: 16px;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  background:
+    linear-gradient(120deg, color-mix(in srgb, var(--route-accent) 8%, transparent), rgba(255, 255, 255, 0.018) 54%),
+    rgba(9, 20, 38, 0.62);
+  color: var(--yf-text);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.22s, border-color 0.22s, background 0.22s, box-shadow 0.22s;
+  animation: yf_fadeUp 0.45s ease backwards;
+}
+
+.YFlow_routeCard::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 20px;
+  bottom: 20px;
+  width: 5px;
+  border-radius: 0 999px 999px 0;
+  background: var(--route-accent);
+  opacity: 0.4;
+  transition: opacity 0.22s, top 0.22s, bottom 0.22s;
+}
+
+.YFlow_routeCard:hover {
+  transform: translateX(-7px);
+  border-color: color-mix(in srgb, var(--route-accent) 52%, transparent);
+  background:
+    linear-gradient(120deg, color-mix(in srgb, var(--route-accent) 16%, transparent), rgba(255, 255, 255, 0.03) 54%),
+    rgba(9, 20, 38, 0.78);
+}
+
+.YFlow_routeCard.is-active {
+  border-color: color-mix(in srgb, var(--route-accent) 72%, #fff);
+  background:
+    linear-gradient(120deg, color-mix(in srgb, var(--route-accent) 24%, transparent), rgba(255, 255, 255, 0.035) 56%),
+    rgba(10, 23, 43, 0.9);
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.28),
+    0 0 34px color-mix(in srgb, var(--route-accent) 16%, transparent);
+}
+
+.YFlow_routeCard.is-active::before {
+  top: 0;
+  bottom: 0;
+  opacity: 1;
+}
+
+.YFlow_routeCard.is-active:hover {
+  transform: none;
+}
+
+.YFlow_routeCard.is-locked {
+  cursor: not-allowed;
+  opacity: 0.74;
+  border-style: dashed;
+  background: rgba(8, 17, 32, 0.5);
+}
+
+.YFlow_routeCard.is-locked:hover {
+  transform: none;
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(8, 17, 32, 0.56);
+}
+
+.YFlow_routeCard.is-locked.is-shaking {
+  animation: yf_shake 0.42s ease;
+}
+
+.YFlow_routeCard.is-main {
+  --route-accent: var(--yf-accent);
+}
+
+.YFlow_avatar {
+  position: relative;
+  flex: 0 0 auto;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 28%, color-mix(in srgb, var(--avatar-accent) 58%, #fff), transparent 58%),
+    linear-gradient(160deg, #223a61, #0b1528);
+  border: 2px solid color-mix(in srgb, var(--avatar-accent) 50%, rgba(255, 255, 255, 0.2));
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+}
+
+.YFlow_avatar-card {
+  width: 112px;
+  height: 136px;
+  border-radius: 18px;
+}
+
+.YFlow_avatarImage {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.YFlow_routeCard:hover .YFlow_avatarImage {
+  transform: scale(1.05);
+}
+
+.YFlow_avatar.is-locked .YFlow_avatarImage {
+  filter: grayscale(0.95) brightness(0.42) contrast(1.05);
+  transform: scale(1.06);
+}
+
+.YFlow_avatarFallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 26%, color-mix(in srgb, var(--avatar-accent) 48%, #fff), transparent 55%),
+    linear-gradient(155deg, #28436d 0%, #0e1c34 100%);
+}
+
+.YFlow_avatarHair {
+  position: absolute;
+  left: 17%;
+  right: 17%;
+  top: 10%;
+  height: 58%;
+  border-radius: 50% 50% 42% 42%;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--avatar-accent) 42%, #1f2b45), #101a2d);
+  opacity: 0.95;
+}
+
+.YFlow_avatarFace {
+  position: absolute;
+  left: 29%;
+  right: 29%;
+  top: 32%;
+  height: 42%;
+  border-radius: 48%;
+  background: linear-gradient(160deg, #ffe9dc, #e7bea8);
+  box-shadow: inset 0 10px 16px rgba(40, 30, 40, 0.14);
+}
+
+.YFlow_avatarInitials {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 9px;
+  font-family: var(--yf-title-font);
+  font-size: 24px;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 2px 9px rgba(0, 0, 0, 0.6);
+}
+
+.YFlow_avatar.is-locked .YFlow_avatarFallback {
+  filter: grayscale(0.9) brightness(0.48);
+}
+
+.YFlow_avatarLock {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.86);
+  background: rgba(4, 11, 22, 0.36);
+  text-shadow: 0 0 18px rgba(0, 0, 0, 0.7);
+}
+
+.YFlow_routeInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  flex: 1;
+  gap: 5px;
+}
+
+.YFlow_routeKicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  color: color-mix(in srgb, var(--route-accent) 74%, #fff);
+  white-space: nowrap;
+}
+
+.YFlow_routeCard.is-locked .YFlow_routeKicker {
+  color: var(--yf-muted);
+}
+
+.YFlow_routeCount {
+  color: var(--yf-muted);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.YFlow_routeName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--yf-title-font);
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: var(--yf-text);
+}
+
+.YFlow_routeCard.is-locked .YFlow_routeName {
+  color: color-mix(in srgb, var(--yf-text) 66%, var(--yf-muted));
+}
+
+.YFlow_routeSub {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 17px;
+  color: var(--yf-muted);
+}
+
+.YFlow_routeBar {
+  position: relative;
+  display: block;
+  height: 5px;
+  width: 100%;
+  margin-top: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+}
+
+.YFlow_routeBar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--route-accent) 54%, transparent), var(--route-accent));
+  box-shadow: 0 0 12px color-mix(in srgb, var(--route-accent) 54%, transparent);
+  transition: width 0.45s ease;
+}
+
+.YFlow_routeCard.is-locked .YFlow_routeBar i {
+  background: rgba(166, 186, 211, 0.28);
+  box-shadow: none;
+}
+
+.YFlow_routeArrow {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--yf-route-accent);
+  background: color-mix(in srgb, var(--yf-route-accent) 10%, transparent);
+  transform: rotate(-90deg);
+  opacity: 0.55;
+  transition: opacity 0.2s, transform 0.2s, background 0.2s;
+}
+
+.YFlow_routeArrow .YFlow_icon {
+  transform: rotate(0deg);
+}
+
+.YFlow_routeCard.is-active .YFlow_routeArrow,
+.YFlow_routeCard:hover .YFlow_routeArrow {
+  opacity: 1;
+  background: color-mix(in srgb, var(--yf-route-accent) 22%, transparent);
+}
+
+.YFlow_routeCard.is-active .YFlow_routeArrow {
+  transform: rotate(0deg);
+}
+
+.YFlow_routeCard.is-active .YFlow_routeArrow .YFlow_icon {
+  transform: rotate(0deg);
+}
+
+.YFlow_routeCard.is-locked .YFlow_routeArrow {
+  transform: rotate(0deg);
+  color: var(--yf-muted);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.YFlow_routeCard.is-locked .YFlow_routeArrow .YFlow_icon {
+  transform: rotate(0deg);
+}
+
+.YFlow_railDivider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 4px 8px 16px;
+  color: var(--yf-muted);
+  font-size: 14px;
+  letter-spacing: 0.24em;
+}
+
+.YFlow_railDivider i {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.16), transparent);
+}
+
+.YFlow_railFooter {
+  flex: 0 0 auto;
+  padding-top: 8px;
+}
+
+.YFlow_railTip {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 64px;
+  padding: 15px 17px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(0, 0, 0, 0.18);
+  color: var(--yf-muted);
+  font-size: 17px;
+  line-height: 1.5;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.YFlow_railTip .YFlow_icon {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--yf-route-accent);
+}
+
+.YFlow_railTip.is-toast {
+  color: var(--yf-text);
+  border-color: color-mix(in srgb, var(--yf-accent) 38%, transparent);
+  background: color-mix(in srgb, var(--yf-accent) 9%, transparent);
+  animation: yf_fadeUp 0.25s ease both;
+}
+
+.YFlow_railTip.is-toast .YFlow_icon {
+  color: var(--yf-accent);
+}
+
+/* ----------------------------- Locked / empty state ------------------------ */
+
+.YFlow_lockedStage {
+  position: relative;
+  z-index: 2;
+  height: calc(100% - 156px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 54px 40px;
+}
+
+.YFlow_lockedCard {
+  width: 980px;
+  padding: 76px 82px 66px;
+  border-radius: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background:
+    linear-gradient(150deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.012)),
+    color-mix(in srgb, var(--yf-panel-solid) 78%, transparent);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(28px);
+  text-align: center;
+  animation: yf_fadeUp 0.55s ease both;
+}
+
+.YFlow_lockedHalo {
+  width: 132px;
+  height: 132px;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--yf-accent);
+  background:
+    radial-gradient(circle, color-mix(in srgb, var(--yf-accent) 18%, transparent), transparent 68%);
+  border: 1px solid color-mix(in srgb, var(--yf-accent) 28%, transparent);
+  box-shadow: 0 0 60px color-mix(in srgb, var(--yf-accent) 18%, transparent);
+}
+
+.YFlow_lockedEyebrow {
+  font-size: 17px;
+  letter-spacing: 0.34em;
+  color: var(--yf-muted);
+}
+
+.YFlow_lockedTitle {
+  margin-top: 16px;
+  font-family: var(--yf-title-font);
+  font-size: 58px;
+  letter-spacing: 0.08em;
+  color: var(--yf-text);
+}
+
+.YFlow_lockedText {
+  margin-top: 26px;
+  font-size: 24px;
+  line-height: 1.95;
+  color: var(--yf-muted);
+}
+
+.YFlow_lockedRule {
+  width: 120px;
+  height: 2px;
+  margin: 38px auto 30px;
+  background: linear-gradient(90deg, transparent, var(--yf-accent), transparent);
+  opacity: 0.7;
+}
+
+.YFlow_lockedHint {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 15px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(0, 0, 0, 0.18);
+  color: color-mix(in srgb, var(--yf-text) 82%, var(--yf-muted));
+  font-size: 19px;
+  letter-spacing: 0.04em;
+}
+
+.YFlow_lockedHint .YFlow_icon {
+  color: var(--yf-accent);
+}
+
+.YFlow_hiddenNotice {
+  position: absolute;
+  left: 50%;
+  bottom: 170px;
+  z-index: 4;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(5, 13, 27, 0.82);
+  color: var(--yf-muted);
+  font-size: 17px;
+  backdrop-filter: blur(18px);
+}
+
+.YFlow_screen button {
+  font-family: inherit;
+}
+
+.YFlow_screen button:focus-visible {
+  outline: 2px solid var(--yf-accent);
+  outline-offset: 4px;
+}

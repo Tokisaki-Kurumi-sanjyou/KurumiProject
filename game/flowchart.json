@@ -1,0 +1,1210 @@
+{
+  "flowcharts": [
+    {
+      "id": "main",
+      "name": "共通路线",
+      "subtitle": "运动会前的日子",
+      "type": "main",
+      "accent": "#e4b437",
+      "order": 0,
+      "avatar": "figure/flowchart/youkuang-main.png",
+      "cover": "background/xiaoyuan.jpg",
+      "description": "从开学第一天的扫把、药瓶，到运动会闭幕的庆功。这里记录陈默在油矿学园与三位女主相遇的日常；关键选择会影响最终进入的个人线。",
+      "condition": "",
+      "nodes": [
+        {
+          "id": "c1",
+          "type": "root",
+          "position": {
+            "x": 450,
+            "y": 40
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "chapterMark": "CHAPTER 1-0",
+            "label": "序章 · 倒霉的早晨",
+            "sceneName": "start.txt",
+            "summary": "陈默早晨被班主任黎泳用扫把棍教训，贾徐周来借数学作业却被同学起哄。张梦柔见陈默手疼，在众人议论中递来一瓶云南白药。",
+            "isRoot": true
+          }
+        },
+        {
+          "id": "q1",
+          "type": "branch",
+          "position": {
+            "x": 450,
+            "y": 210
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "label": "选择 · 收下云南白药吗？",
+            "sceneName": "start.txt",
+            "summary": "张梦柔递来云南白药。收下并真诚道谢会增加她的好感；谢绝则不会。",
+            "point": "main_q1",
+            "key": true
+          }
+        },
+        {
+          "id": "q1_accept",
+          "type": "event",
+          "position": {
+            "x": 265,
+            "y": 380
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "affinity": {
+              "zmr": 1
+            },
+            "label": "收下药，真诚道谢",
+            "sceneName": "q1c1.txt",
+            "summary": "陈默收下药并道谢，又夸会长好看，惹得她害羞；下课后还药时说药瓶上有她的香气，张梦柔脸红着抢回喷剂。张梦柔好感 +1。"
+          }
+        },
+        {
+          "id": "q1_decline",
+          "type": "event",
+          "position": {
+            "x": 635,
+            "y": 380
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "label": "谢绝会长",
+            "sceneName": "q1c2.txt",
+            "summary": "陈默谢绝会长，确认自己的伤并无大碍。张梦柔再次确认他没事后回到座位；她的好感不变。"
+          }
+        },
+        {
+          "id": "c2",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 550
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbu.jpg",
+            "chapterMark": "CHAPTER 1-1",
+            "label": "第一章 · 美术委员的邀请",
+            "sceneName": "start.txt",
+            "summary": "陈默和贾徐周去食堂的路上路过校园花园，看见在写生的美术委员江浅墨。贾徐周干脆地先溜走，江浅墨问陈默能否当她的模特。",
+            "point": "main_c2"
+          }
+        },
+        {
+          "id": "q2",
+          "type": "branch",
+          "position": {
+            "x": 450,
+            "y": 720
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbu.jpg",
+            "label": "选择 · 答应当模特吗？",
+            "sceneName": "start.txt",
+            "summary": "江浅墨请陈默当人物写生模特。答应会增加她的好感，并改变当天体育课的特别剧情；婉拒则不会。",
+            "point": "main_q2",
+            "key": true
+          }
+        },
+        {
+          "id": "q2_accept",
+          "type": "event",
+          "position": {
+            "x": 265,
+            "y": 890
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbu.jpg",
+            "affinity": {
+              "jqm": 1
+            },
+            "label": "答应模特邀请",
+            "sceneName": "q2c1.txt",
+            "summary": "陈默靠在花坛边当模特，约十分钟后江浅墨完成速写并夸他帅；他话多被吐槽，又请她帮忙吹手，被她笑着威胁“抽你哦”。江浅墨好感 +1。"
+          }
+        },
+        {
+          "id": "q2_decline",
+          "type": "event",
+          "position": {
+            "x": 635,
+            "y": 890
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbu.jpg",
+            "label": "婉拒邀请",
+            "sceneName": "q2c2.txt",
+            "summary": "陈默以有事为由婉拒，说自己不是不想帮。江浅墨表示理解，让他先去忙；陈默因为自己的“急事”其实只是肚子饿而有点愧疚。"
+          }
+        },
+        {
+          "id": "c3",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 1060
+          },
+          "data": {
+            "preview": "background/schooltianqiaonight.jpg",
+            "chapterMark": "CHAPTER 1-2",
+            "label": "第二章 · 体育课与泡面",
+            "sceneName": "start.txt",
+            "summary": "午饭时贾徐周被食堂的丸子酸到；下午体育课，霄云飒在跑道上跑得飞快。若陈默此前答应当模特，会插入江浅墨的体育课特别剧情（操场取景、抓手）；否则是他梦见三人的搞笑插曲。傍晚两人翻栅栏买泡面，在天桥看见学生会室里的张梦柔。",
+            "point": "main_c3"
+          }
+        },
+        {
+          "id": "q3",
+          "type": "branch",
+          "position": {
+            "x": 450,
+            "y": 1230
+          },
+          "data": {
+            "preview": "background/schooltianqiaonight.jpg",
+            "label": "选择 · 怎么吃泡面？",
+            "sceneName": "start.txt",
+            "summary": "晚读只剩五分钟，陈默和贾徐周还在天桥吃泡面。吃得狼吞虎咽会呛到，稍微加快速度则会和贾徐周争论泡面口味；两种吃法带来不同的夜晚插曲。",
+            "point": "main_q3",
+            "key": true
+          }
+        },
+        {
+          "id": "q3_wolf",
+          "type": "event",
+          "position": {
+            "x": 265,
+            "y": 1400
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "label": "狼吞虎咽",
+            "sceneName": "q3c1.txt",
+            "summary": "陈默吃得飞快，被辣汤呛到；张梦柔从学生会室送来牛奶，还警告贾徐周不要乱叫“女朋友”。最后三人发现晚读只剩一分钟，一起冲向教室。"
+          }
+        },
+        {
+          "id": "q3_hurry",
+          "type": "event",
+          "position": {
+            "x": 635,
+            "y": 1400
+          },
+          "data": {
+            "preview": "background/schooltianqiaonight.jpg",
+            "label": "稍微加快速度",
+            "sceneName": "q3c2.txt",
+            "summary": "陈默稍微加快速度吃完面，和贾徐周争论番茄味与红烧牛肉味哪个更好；争了两分钟才发现晚读只剩一分钟，急忙跑回教室。"
+          }
+        },
+        {
+          "id": "c4",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 1570
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "chapterMark": "CHAPTER 1-3",
+            "label": "第三章 · 学生会室的第一夜",
+            "sceneName": "start.txt",
+            "summary": "黎泳宣布下周五举行运动会，并指定张梦柔负责置办。张梦柔在班里招募不到人手，晚上请求陈默帮忙——说他是“特别的”，陈默答应了。两人在楼道遇到江浅墨，一同前往学生会办公室开始第一次策划，陈默负责后勤，江浅墨负责美工宣传。",
+            "point": "main_c4"
+          }
+        },
+        {
+          "id": "c5",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 1740
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "chapterMark": "CHAPTER 1-4",
+            "label": "第四章 · 四人的筹备组",
+            "sceneName": "start2.txt",
+            "summary": "第二天一早，张梦柔和江浅墨在班里再次招募开幕式节目负责人，霄云飒主动报名担任编舞。随后四人在学生会办公室开全体会议，确定各自任务，并约好周日一起逛商场，增进团队之间的感情。",
+            "point": "main_c5"
+          }
+        },
+        {
+          "id": "c6",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 1910
+          },
+          "data": {
+            "preview": "background/naichadian.jpg",
+            "chapterMark": "CHAPTER 1-5",
+            "label": "第五章 · 周日的团建",
+            "sceneName": "start2.txt",
+            "summary": "周日，四人在天桥集合，去商场、书店和饮品店消磨时光。若陈默此前收下了张梦柔的药，下午茶时会触发她亲手喂他吃蛋糕的特别剧情；否则大家分吃大蛋糕。傍晚各自回家。",
+            "point": "main_c6"
+          }
+        },
+        {
+          "id": "c7",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 2080
+          },
+          "data": {
+            "preview": "background/playground.jpg",
+            "chapterMark": "CHAPTER 1-6",
+            "label": "第六章 · 跑道上的意外",
+            "sceneName": "start3.txt",
+            "summary": "运动会前的体育课自由活动时，霄云飒在跑道上失去重心摔倒，腿部擦破、渗出血滴；陈默跑过去查看。体育课后的学生会室里，大家得知事故后很担心，霄云飒表示不会耽误运动会；张梦柔宣布明天正式开始筹备。",
+            "point": "main_c7"
+          }
+        },
+        {
+          "id": "q4",
+          "type": "branch",
+          "position": {
+            "x": 450,
+            "y": 2250
+          },
+          "data": {
+            "preview": "background/playground.jpg",
+            "label": "选择 · 怎么帮霄云飒？",
+            "sceneName": "start3.txt",
+            "summary": "霄云飒摔倒后腿部擦伤。陈默可以把她扶到跑道边，也可以先去医务室拿创可贴再回来帮她贴上；后者会增加她的好感。",
+            "point": "main_q4",
+            "key": true
+          }
+        },
+        {
+          "id": "q4_help_only",
+          "type": "event",
+          "position": {
+            "x": 265,
+            "y": 2420
+          },
+          "data": {
+            "preview": "background/playground.jpg",
+            "label": "把她扶到跑道边",
+            "sceneName": "q4c1.txt",
+            "summary": "陈默把霄云飒扶到跑道边的椅子上，让她休息。她让他去帮同学踢球，说自己歇一会就好；陈默担心，但还是被劝去了球场。霄云飒好感不变。"
+          }
+        },
+        {
+          "id": "q4_bandaid",
+          "type": "event",
+          "position": {
+            "x": 635,
+            "y": 2420
+          },
+          "data": {
+            "preview": "background/playground.jpg",
+            "affinity": {
+              "xys": 1
+            },
+            "label": "帮她贴上创可贴",
+            "sceneName": "q4c2.txt",
+            "summary": "陈默拒绝男生的邀请，跑去医务室要来创可贴，回来帮霄云飒贴上。她羞红了脸，说这是第一次被男生摸到腿，并不讨厌他的触碰；陈默心慌地离开。霄云飒好感 +1。"
+          }
+        },
+        {
+          "id": "c8",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 2590
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "chapterMark": "CHAPTER 1-7",
+            "label": "第七章 · 运动会前夜",
+            "sceneName": "start3.txt",
+            "summary": "第二天，陈默请大家吃炸鸡，带着同学提前布置好操场，得到三位女主夸赞。晚上在学生会办公室，三人各自的工作还没有完成，张梦柔问陈默想先帮谁，另外两人也同意让他先重点帮一人。",
+            "point": "main_c8"
+          }
+        },
+        {
+          "id": "q5",
+          "type": "branch",
+          "position": {
+            "x": 450,
+            "y": 2760
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "label": "选择 · 先帮谁？",
+            "sceneName": "start3.txt",
+            "summary": "江浅墨提议陈默先重点帮一个人，其余两人之后再帮；张梦柔和霄云飒都同意。陈默需要决定先帮江浅墨、张梦柔还是霄云飒。",
+            "point": "main_q5",
+            "key": true
+          }
+        },
+        {
+          "id": "final_jqm",
+          "type": "event",
+          "position": {
+            "x": 80,
+            "y": 2930
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "affinity": {
+              "jqm": 1
+            },
+            "finalRoute": 1,
+            "label": "先帮江浅墨",
+            "sceneName": "finalc1.txt",
+            "summary": "陈默选择先帮江浅墨做美术宣传。江浅墨开心地说有他帮助一定能画出很好看的宣传画，张梦柔和霄云飒也认可这个安排。江浅墨好感 +1。若此前已答应担任她的模特，运动会结束后将进入江浅墨的个人线。"
+          }
+        },
+        {
+          "id": "final_zmr",
+          "type": "event",
+          "position": {
+            "x": 450,
+            "y": 2930
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "affinity": {
+              "zmr": 1
+            },
+            "finalRoute": 2,
+            "label": "先帮张梦柔",
+            "sceneName": "finalc2.txt",
+            "summary": "陈默选择先帮张梦柔管理事务。她说这活很累，陈默回答只要能帮到会长再累都无所谓，惹得江浅墨和霄云飒打趣她害羞；张梦柔欢迎他，并小声说“希望你来”。张梦柔好感 +1。若此前收下了她的云南白药，运动会结束后将进入张梦柔的个人线。"
+          }
+        },
+        {
+          "id": "final_xys",
+          "type": "event",
+          "position": {
+            "x": 820,
+            "y": 2930
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "affinity": {
+              "xys": 1
+            },
+            "finalRoute": 3,
+            "label": "先帮霄云飒",
+            "sceneName": "finalc3.txt",
+            "summary": "陈默选择先帮霄云飒编舞。他说“霄同学的忙就是我的忙，我们是一体的”，被江浅墨吐槽恶心、张梦柔追问，最后霄云飒用“工作的时候意念是一体的”替他解围。霄云飒好感 +1。若此前替她贴过创可贴，运动会结束后将进入霄云飒的个人线。"
+          }
+        },
+        {
+          "id": "c9",
+          "type": "chapter",
+          "position": {
+            "x": 450,
+            "y": 3100
+          },
+          "data": {
+            "preview": "background/ydhplayground.png",
+            "chapterMark": "CHAPTER 1-8",
+            "label": "第八章 · 运动会开幕",
+            "sceneName": "start3.txt",
+            "summary": "最后两三天里，四人继续为运动会做准备。开幕当天，江浅墨的画吸引了许多同学，霄云飒编舞的班级舞蹈赢得掌声，班级最终获得综合第一；会后办公室庆功，大家约定以后常来学生会室，永远是最好的朋友。随后剧情根据此前的选择进入个人线或共通结局。",
+            "point": "main_c9"
+          }
+        },
+        {
+          "id": "common_end",
+          "type": "ending",
+          "position": {
+            "x": 450,
+            "y": 3270
+          },
+          "data": {
+            "preview": "background/xiaoyuan.jpg",
+            "chapterMark": "CHAPTER 1-9",
+            "label": "共通结局 · 朋友们的明天",
+            "sceneName": "gonglueshibai.txt",
+            "summary": "没有满足任何一位女主的个人线条件时，故事进入共通结局：陈默有空就去学生会办公室闲聊，朋友们也常来。他仍要面对黎泳和学习压力，但有朋友们的鼓励，他不再愁眉苦脸，愿意勇敢面对未来。"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "main-e1",
+          "source": "c1",
+          "target": "q1"
+        },
+        {
+          "id": "main-e2",
+          "source": "q1",
+          "target": "q1_accept"
+        },
+        {
+          "id": "main-e3",
+          "source": "q1",
+          "target": "q1_decline"
+        },
+        {
+          "id": "main-e4",
+          "source": "q1_accept",
+          "target": "c2"
+        },
+        {
+          "id": "main-e5",
+          "source": "q1_decline",
+          "target": "c2"
+        },
+        {
+          "id": "main-e6",
+          "source": "c2",
+          "target": "q2"
+        },
+        {
+          "id": "main-e7",
+          "source": "q2",
+          "target": "q2_accept"
+        },
+        {
+          "id": "main-e8",
+          "source": "q2",
+          "target": "q2_decline"
+        },
+        {
+          "id": "main-e9",
+          "source": "q2_accept",
+          "target": "c3"
+        },
+        {
+          "id": "main-e10",
+          "source": "q2_decline",
+          "target": "c3"
+        },
+        {
+          "id": "main-e11",
+          "source": "c3",
+          "target": "q3"
+        },
+        {
+          "id": "main-e12",
+          "source": "q3",
+          "target": "q3_wolf"
+        },
+        {
+          "id": "main-e13",
+          "source": "q3",
+          "target": "q3_hurry"
+        },
+        {
+          "id": "main-e14",
+          "source": "q3_wolf",
+          "target": "c4"
+        },
+        {
+          "id": "main-e15",
+          "source": "q3_hurry",
+          "target": "c4"
+        },
+        {
+          "id": "main-e16",
+          "source": "c4",
+          "target": "c5"
+        },
+        {
+          "id": "main-e17",
+          "source": "c5",
+          "target": "c6"
+        },
+        {
+          "id": "main-e18",
+          "source": "c6",
+          "target": "c7"
+        },
+        {
+          "id": "main-e19",
+          "source": "c7",
+          "target": "q4"
+        },
+        {
+          "id": "main-e20",
+          "source": "q4",
+          "target": "q4_help_only"
+        },
+        {
+          "id": "main-e21",
+          "source": "q4",
+          "target": "q4_bandaid"
+        },
+        {
+          "id": "main-e22",
+          "source": "q4_help_only",
+          "target": "c8"
+        },
+        {
+          "id": "main-e23",
+          "source": "q4_bandaid",
+          "target": "c8"
+        },
+        {
+          "id": "main-e24",
+          "source": "c8",
+          "target": "q5"
+        },
+        {
+          "id": "main-e25",
+          "source": "q5",
+          "target": "final_jqm"
+        },
+        {
+          "id": "main-e26",
+          "source": "q5",
+          "target": "final_zmr"
+        },
+        {
+          "id": "main-e27",
+          "source": "q5",
+          "target": "final_xys"
+        },
+        {
+          "id": "main-e28",
+          "source": "final_jqm",
+          "target": "c9"
+        },
+        {
+          "id": "main-e29",
+          "source": "final_zmr",
+          "target": "c9"
+        },
+        {
+          "id": "main-e30",
+          "source": "final_xys",
+          "target": "c9"
+        },
+        {
+          "id": "main-e31",
+          "source": "c9",
+          "target": "common_end"
+        }
+      ]
+    },
+    {
+      "id": "jqm",
+      "name": "江浅墨",
+      "subtitle": "把彼此画进画里",
+      "type": "character",
+      "accent": "#ddc288",
+      "order": 1,
+      "avatar": "figure/flowchart/jqm.png",
+      "cover": "background/xiaoyuanmanbuhuanghun.jpg",
+      "description": "从校园花园的写生邀请，到公园约会与一个月后的花坛告白；江浅墨把陈默画进画纸，也把两人的时光写进了未来。",
+      "condition": "在美术委员的邀请中答应当模特，并在运动会筹备时选择先帮江浅墨。",
+      "nodes": [
+        {
+          "id": "jqm_root",
+          "type": "root",
+          "position": {
+            "x": 80,
+            "y": 40
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbu.jpg",
+            "chapterMark": "CHAPTER 2-1",
+            "label": "第一章 · 花园写生",
+            "sceneName": "grxjqm.txt",
+            "summary": "运动会结束后的某个午后，陈默路过校园花园，看见江浅墨正在写生。贾徐周从背后大声打招呼，惊动了专注作画的江浅墨。她说想把学校最美的角落画下来，为下个月的校园艺术节做准备；贾徐周半开玩笑地推荐陈默当模特，江浅墨期待地问他愿不愿意。",
+            "isRoot": true
+          }
+        },
+        {
+          "id": "jqm_ch2",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 210
+          },
+          "data": {
+            "preview": "background/library.jpg",
+            "chapterMark": "CHAPTER 2-2",
+            "label": "第二章 · 模特邀约",
+            "sceneName": "grxjqm.txt",
+            "summary": "几天后的图书馆，江浅墨请陈默周末到学生会室担任人物素描模特；贾徐周突然出现，替他答应了，还定好周六上午九点。江浅墨开心地表示会准备点心。随后场景转到学生会室，张梦柔不知何时出现，问他们在做什么。",
+            "point": "jqm_ch2"
+          }
+        },
+        {
+          "id": "jqm_ch3",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 380
+          },
+          "data": {
+            "preview": "background/xshroomday.jpg",
+            "chapterMark": "CHAPTER 2-3",
+            "label": "第三章 · 绘画时光",
+            "sceneName": "grxjqm.txt",
+            "summary": "陈默在学生会室当绘画模特。长时间保持姿势让他浑身僵硬；江浅墨让他休息，递来一瓶水和先前答应的曲奇、果汁，还夸他轮廓分明、很适合当模特。休息之后，两人继续作画。",
+            "point": "jqm_ch3"
+          }
+        },
+        {
+          "id": "jqm_ch4",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 550
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbuhuanghun.jpg",
+            "chapterMark": "CHAPTER 2-4",
+            "label": "第四章 · 画作完成",
+            "sceneName": "grxjqm.txt",
+            "summary": "傍晚，江浅墨请陈默跟她去补完画作最后的风景。她很快完成了这幅画，说这是自己画得最满意的一幅：画中的陈默比现实更帅，衣褶、光影都很细致，右下角还有她的签名和小爱心。她紧张地邀请陈默下周末一起去公园写生，陈默答应了。",
+            "point": "jqm_ch4"
+          }
+        },
+        {
+          "id": "jqm_ch5",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 720
+          },
+          "data": {
+            "preview": "background/park.jpg",
+            "chapterMark": "CHAPTER 2-5",
+            "label": "第五章 · 公园写生",
+            "sceneName": "grxjqm.txt",
+            "summary": "周末，两人在公园写生。江浅墨教陈默画画，虽然他画得很糟，她仍耐心指导。中午分享便当时，她做了动物饭团，还撒娇要喂他。下午陈默继续练习；夕阳西下时，江浅墨问以后有绘画活动还能不能叫他，陈默答应了。分别后，他心里有些空落落的。",
+            "point": "jqm_ch5"
+          }
+        },
+        {
+          "id": "jqm_ch6",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 890
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbunight.jpg",
+            "chapterMark": "CHAPTER 2-6",
+            "label": "第六章 · 一个月后的夜晚",
+            "sceneName": "grxjqm.txt",
+            "summary": "一个月后的放学后，江浅墨说有幅重要的画需要陈默协作，约他到学校花坛。陈默到了才发现她根本没有带画板；她红着脸、紧张地捏着衣角，像是有重要的话要说。贾徐周的声音从身后传来，让紧张的气氛稍稍松动。",
+            "point": "jqm_ch6"
+          }
+        },
+        {
+          "id": "jqm_ch7",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 1060
+          },
+          "data": {
+            "preview": "background/xiaoyuanmanbunight.jpg",
+            "chapterMark": "CHAPTER 2-7",
+            "label": "第七章 · 月光下的告白",
+            "sceneName": "grxjqm.txt",
+            "summary": "在花坛边，陈默先开口向江浅墨告白。江浅墨露出安心又幸福的笑容，说自己也最喜欢陈默，并扑上去抱住他。她凑到他耳边说：“陈默同学就是我最满意的画作哦～。”",
+            "point": "jqm_ch7"
+          }
+        },
+        {
+          "id": "jqm_ch8",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 1230
+          },
+          "data": {
+            "preview": "background/park2.jpg",
+            "chapterMark": "CHAPTER 2-8",
+            "label": "第八章 · 恋爱后的日常",
+            "sceneName": "grxjqm.txt",
+            "summary": "交往后，两人经常外出写生。这次他们来到一条有河的新公园，江浅墨说今天要画“亲爱的”，陈默也试着画她，她小心收好他的画。晨跑的霄云飒路过，送给他们一对镶着蓝宝石和粉宝石的戒指，并祝福两人长长久久。",
+            "point": "jqm_ch8"
+          }
+        },
+        {
+          "id": "jqm_end",
+          "type": "ending",
+          "position": {
+            "x": 80,
+            "y": 1400
+          },
+          "data": {
+            "preview": "background/library.jpg",
+            "chapterMark": "CHAPTER 2-9",
+            "label": "结局 · 最美的画作",
+            "sceneName": "grxjqm.txt",
+            "summary": "江浅墨把两人公园写生的画拿给陈默看，准备拿去参赛；画里满是阳光、树影和两人的幸福点滴。陈默夸它是 No.1。这幅画后来在艺术节获得特等奖，但江浅墨说，和陈默一起的时光才最珍贵，画只是附带品。",
+            "point": "jqm_end"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "jqm-e1",
+          "source": "jqm_root",
+          "target": "jqm_ch2"
+        },
+        {
+          "id": "jqm-e2",
+          "source": "jqm_ch2",
+          "target": "jqm_ch3"
+        },
+        {
+          "id": "jqm-e3",
+          "source": "jqm_ch3",
+          "target": "jqm_ch4"
+        },
+        {
+          "id": "jqm-e4",
+          "source": "jqm_ch4",
+          "target": "jqm_ch5"
+        },
+        {
+          "id": "jqm-e5",
+          "source": "jqm_ch5",
+          "target": "jqm_ch6"
+        },
+        {
+          "id": "jqm-e6",
+          "source": "jqm_ch6",
+          "target": "jqm_ch7"
+        },
+        {
+          "id": "jqm-e7",
+          "source": "jqm_ch7",
+          "target": "jqm_ch8"
+        },
+        {
+          "id": "jqm-e8",
+          "source": "jqm_ch8",
+          "target": "jqm_end"
+        }
+      ]
+    },
+    {
+      "id": "zmr",
+      "name": "张梦柔",
+      "subtitle": "会长的心事",
+      "type": "character",
+      "accent": "#c35d76",
+      "order": 2,
+      "avatar": "figure/flowchart/zmr.png",
+      "cover": "background/schooltiantai.jpg",
+      "description": "从运动会后的器材清单开始，陈默与学生会会长张梦柔在学生会室一起工作，在天桥、图书馆和天台之间慢慢走近彼此。",
+      "condition": "收下张梦柔的云南白药，并在运动会筹备时选择先帮张梦柔。",
+      "nodes": [
+        {
+          "id": "zmr_root",
+          "type": "root",
+          "position": {
+            "x": 80,
+            "y": 40
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "label": "第一章 · 日常的相遇",
+            "sceneName": "grxzmr.txt",
+            "summary": "运动会结束一周后的某个课间，张梦柔请陈默帮忙整理运动会后的器材清单。陈默看着她认真的表情有些紧张；贾徐周挤眉弄眼地调侃“会长亲自邀请”，张梦柔脸红着说只是工作需要。",
+            "isRoot": true,
+            "chapterMark": "CHAPTER 3-1"
+          }
+        },
+        {
+          "id": "zmr_ch2",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 210
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "label": "第二章 · 共同工作",
+            "sceneName": "grxzmr.txt",
+            "summary": "放学后的学生会办公室，张梦柔翻阅文件、核对器材；陈默看着她专注的侧脸，心跳不自觉地加快。江浅墨突然出现，好奇地张望，打趣两句后便说不再打扰，离开了。",
+            "point": "zmr_ch2",
+            "chapterMark": "CHAPTER 3-2"
+          }
+        },
+        {
+          "id": "zmr_ch3",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 380
+          },
+          "data": {
+            "preview": "background/xshroomlighton.jpg",
+            "label": "第三章 · 感情萌芽",
+            "sceneName": "grxzmr.txt",
+            "summary": "连续几天的共同工作后，张梦柔让陈默帮她拿文件夹。递文件时两人的手指不经意碰到，她慌忙缩手道谢，空气里弥漫起微妙的氛围。",
+            "point": "zmr_ch3",
+            "chapterMark": "CHAPTER 3-3"
+          }
+        },
+        {
+          "id": "zmr_ch4",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 550
+          },
+          "data": {
+            "preview": "background/schooltianqiaonight.jpg",
+            "label": "第四章 · 天桥上的邀约",
+            "sceneName": "grxzmr.txt",
+            "summary": "完成工作的夜晚，两人站在天桥上。张梦柔感谢陈默这几天一直陪着她；陈默问她周末要不要一起去图书馆，她红着脸答应了。",
+            "point": "zmr_ch4",
+            "chapterMark": "CHAPTER 3-4"
+          }
+        },
+        {
+          "id": "zmr_ch5",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 720
+          },
+          "data": {
+            "preview": "background/library.jpg",
+            "label": "第五章 · 日常互动",
+            "sceneName": "grxzmr.txt",
+            "summary": "周末的图书馆，张梦柔坦白她知道陈默其实是想陪她。霄云飒路过，看了他们一眼后说只是来看看书，便赶快离开，留下陈默疑惑她是不是知道了什么。",
+            "point": "zmr_ch5",
+            "chapterMark": "CHAPTER 3-5"
+          }
+        },
+        {
+          "id": "zmr_ch6",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 890
+          },
+          "data": {
+            "preview": "background/schooltiantai.jpg",
+            "label": "第六章 · 感情升温",
+            "sceneName": "grxzmr.txt",
+            "summary": "之后的日子，午休时张梦柔把亲手做的便当送给陈默，他狼吞虎咽地吃完。两人在校园散步时，江浅墨突然出现，问会长是不是在约会，张梦柔脸红着否认；陈默感觉周围的同学都在有意为他们创造独处机会，也想让这段感情更进一步。",
+            "point": "zmr_ch6",
+            "chapterMark": "CHAPTER 3-6"
+          }
+        },
+        {
+          "id": "zmr_ch7",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 1060
+          },
+          "data": {
+            "preview": "background/schooltianqiaonight.jpg",
+            "label": "第七章 · 告白前奏",
+            "sceneName": "grxzmr.txt",
+            "summary": "一个月后的夜晚，两人再次来到天桥。陈默想说却说不出口，害怕失败后连朋友都做不成；张梦柔似乎意识到了什么，脸瞬间变得通红。远处贾徐周大喊着为陈默加油。",
+            "point": "zmr_ch7",
+            "chapterMark": "CHAPTER 3-7"
+          }
+        },
+        {
+          "id": "zmr_ch8",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 1230
+          },
+          "data": {
+            "preview": "background/schooltianqiaonight.jpg",
+            "label": "第八章 · 告白场景",
+            "sceneName": "grxzmr.txt",
+            "summary": "在贾徐周的鼓励下，陈默大声向张梦柔告白：“会长！我喜欢你！做我的女朋友吧！”张梦柔眼眶微红，说“笨蛋……让我等这么久……”，并坦白从陈默答应帮她那天起就喜欢他。她答应做他的女朋友；周围已经围了十来个同学，江浅墨和霄云飒也在人群中。",
+            "point": "zmr_ch8",
+            "chapterMark": "CHAPTER 3-8"
+          }
+        },
+        {
+          "id": "zmr_ch9",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 1400
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "label": "第九章 · 甜蜜日常",
+            "sceneName": "grxzmr.txt",
+            "summary": "交往后，张梦柔在教室里小声约陈默放学后“老地方”见。江浅墨打趣他们又在打情骂俏，陈默赶紧捂住她的嘴；霄云飒也点破同学们已经被“狗粮”喂饱。在同学们嫉妒的目光中，两人一起离开教室，前往“老地方”。",
+            "point": "zmr_ch9",
+            "chapterMark": "CHAPTER 3-9"
+          }
+        },
+        {
+          "id": "zmr_end",
+          "type": "ending",
+          "position": {
+            "x": 80,
+            "y": 1570
+          },
+          "data": {
+            "preview": "background/schooltiantai.jpg",
+            "label": "终章 · 顶楼的约定",
+            "sceneName": "grxzmr.txt",
+            "summary": "所谓的“老地方”是教学楼顶楼，那里成了两人的秘密基地。张梦柔说“要一直……在一起哦……”，陈默毫不犹豫地答应，说自己最喜欢会长。时光流转，故事在尾声影片和制作名单中结束。",
+            "point": "zmr_end",
+            "chapterMark": "CHAPTER 3-10"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "zmr-e1",
+          "source": "zmr_root",
+          "target": "zmr_ch2"
+        },
+        {
+          "id": "zmr-e2",
+          "source": "zmr_ch2",
+          "target": "zmr_ch3"
+        },
+        {
+          "id": "zmr-e3",
+          "source": "zmr_ch3",
+          "target": "zmr_ch4"
+        },
+        {
+          "id": "zmr-e4",
+          "source": "zmr_ch4",
+          "target": "zmr_ch5"
+        },
+        {
+          "id": "zmr-e5",
+          "source": "zmr_ch5",
+          "target": "zmr_ch6"
+        },
+        {
+          "id": "zmr-e6",
+          "source": "zmr_ch6",
+          "target": "zmr_ch7"
+        },
+        {
+          "id": "zmr-e7",
+          "source": "zmr_ch7",
+          "target": "zmr_ch8"
+        },
+        {
+          "id": "zmr-e8",
+          "source": "zmr_ch8",
+          "target": "zmr_ch9"
+        },
+        {
+          "id": "zmr-e9",
+          "source": "zmr_ch9",
+          "target": "zmr_end"
+        }
+      ]
+    },
+    {
+      "id": "xys",
+      "name": "霄云飒",
+      "subtitle": "跑道尽头的答案",
+      "type": "character",
+      "accent": "#6d9fe8",
+      "order": 3,
+      "avatar": "figure/flowchart/xys.png",
+      "cover": "background/playground.jpg",
+      "description": "从体育课的意外摔倒开始，陈默与体育特长生霄云飒在医务室、公园、图书馆和天台之间，一点点靠近彼此。",
+      "condition": "替摔伤的霄云飒贴上创可贴，并在运动会筹备时选择先帮霄云飒。",
+      "nodes": [
+        {
+          "id": "xys_root",
+          "type": "root",
+          "position": {
+            "x": 80,
+            "y": 40
+          },
+          "data": {
+            "preview": "background/playground.jpg",
+            "label": "第一章 · 体育课相遇",
+            "sceneName": "grxxys.txt",
+            "summary": "运动会结束后的第一节体育课，老师宣布进行1000米测试。霄云飒一路领先；陈默跑到第三圈时脚下一滑，重重摔在跑道上，膝盖擦伤。霄云飒回头看到他摔倒，立刻离开跑道跑向他，蹲下查看伤势——语气冷淡，动作却很轻柔。",
+            "isRoot": true,
+            "chapterMark": "CHAPTER 4-1"
+          }
+        },
+        {
+          "id": "xys_ch2",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 210
+          },
+          "data": {
+            "preview": "background/office.jpg",
+            "label": "第二章 · 医务室相处",
+            "sceneName": "grxxys.txt",
+            "summary": "陈默被送到医务室，医务老师要去处理其他同学，霄云飒主动接过碘伏和棉签替他消毒。她说陈默也帮过自己，所以一定要帮他；处理完伤口后，她叮嘱陈默休息三天、暂时不要剧烈运动。",
+            "point": "xys_ch2",
+            "chapterMark": "CHAPTER 4-2"
+          }
+        },
+        {
+          "id": "xys_ch3",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 380
+          },
+          "data": {
+            "preview": "background/park2.jpg",
+            "label": "第三章 · 晨跑偶遇",
+            "sceneName": "grxxys.txt",
+            "summary": "几天后的周末早晨，陈默按医嘱休息了三天，第一次恢复跑步，在公园遇到正在晨跑的霄云飒。她纠正他的呼吸和节奏，放慢速度陪他训练；在阳光下并肩奔跑时，陈默看着她的身姿不禁入迷。",
+            "point": "xys_ch3",
+            "chapterMark": "CHAPTER 4-3"
+          }
+        },
+        {
+          "id": "xys_ch4",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 550
+          },
+          "data": {
+            "preview": "background/library.jpg",
+            "label": "第四章 · 图书馆偶遇",
+            "sceneName": "grxxys.txt",
+            "summary": "期中考试前一周，陈默在图书馆复习，听到霄云飒对着物理课本小声叹息。她的笔记本上满是涂改痕迹，坦白自己完全不懂物理。陈默提出教她，她犹豫后轻轻点头，向他道谢。",
+            "point": "xys_ch4",
+            "chapterMark": "CHAPTER 4-4"
+          }
+        },
+        {
+          "id": "xys_ch5",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 720
+          },
+          "data": {
+            "preview": "background/librarynight.jpg",
+            "label": "第五章 · 补习日常",
+            "sceneName": "grxxys.txt",
+            "summary": "接下来的几天，两人每天放学后都留在图书馆补习。霄云飒会问“为什么F=ma”，思考时习惯咬铅笔，橡皮都被咬变形；草稿纸上画满问号。陈默用最简单的话给她讲解，她终于明白了一点，并夸他教得好。",
+            "point": "xys_ch5",
+            "chapterMark": "CHAPTER 4-5"
+          }
+        },
+        {
+          "id": "xys_ch6",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 890
+          },
+          "data": {
+            "preview": "background/schooltiantainight.jpg",
+            "label": "第六章 · 考试前夕",
+            "sceneName": "grxxys.txt",
+            "summary": "考试前夜，两人约在楼顶见面。霄云飒很紧张，问“明天会考吗？”，指尖微微发抖。陈默说她进步很大，不用担心，轻轻握住她的手为她打气；她红着脸道谢。",
+            "point": "xys_ch6",
+            "chapterMark": "CHAPTER 4-6"
+          }
+        },
+        {
+          "id": "xys_ch7",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 1060
+          },
+          "data": {
+            "preview": "background/classroom.jpg",
+            "label": "第七章 · 考试之后",
+            "sceneName": "grxxys.txt",
+            "summary": "成绩公布那天，霄云飒兴奋地跑来告诉陈默自己进步了50名，露出难得的灿烂笑容。体育课上，她递给陈默一瓶运动饮料作为答谢，并害羞地请求以后不会的知识还能再教她；陈默一口答应，她开心地道谢。",
+            "point": "xys_ch7",
+            "chapterMark": "CHAPTER 4-7"
+          }
+        },
+        {
+          "id": "xys_ch8",
+          "type": "chapter",
+          "position": {
+            "x": 80,
+            "y": 1230
+          },
+          "data": {
+            "preview": "background/xiaoyuannignt.jpg",
+            "label": "第八章 · 月下的告白",
+            "sceneName": "grxxys.txt",
+            "summary": "从那天起，霄云飒每天都会等陈默放学。一天晚上，陈默向她告白；她先沉默，随后用自己的方式答应：“以后校园里的、人生里的各种问题，都要好好请教陈同学呢～当然了，我也会好好帮助陈同学的！！”陈默激动地抱住她。贾徐周、张梦柔和江浅墨先后出现，惊讶之余送上祝福；江浅墨还想把这一幕画下来。",
+            "point": "xys_ch8",
+            "chapterMark": "CHAPTER 4-8"
+          }
+        },
+        {
+          "id": "xys_end",
+          "type": "ending",
+          "position": {
+            "x": 80,
+            "y": 1400
+          },
+          "data": {
+            "preview": "background/schooltiantaisunset.jpg",
+            "label": "结局 · 夕阳下的约定",
+            "sceneName": "grxxys.txt",
+            "summary": "一个夕阳下，霄云飒担心自己的学习会拖累陈默。陈默走近她，说她很聪明，并承诺就算她学不会，也会像她跑步那样坚持不懈地教她，因为他喜欢她。她终于放下心，说“复议……关于这点，我也一样啊！！”。两人的手轻轻相触，影子在夕阳里重叠；随后是片尾影片。",
+            "point": "xys_end",
+            "chapterMark": "CHAPTER 4-9"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "xys-e1",
+          "source": "xys_root",
+          "target": "xys_ch2"
+        },
+        {
+          "id": "xys-e2",
+          "source": "xys_ch2",
+          "target": "xys_ch3"
+        },
+        {
+          "id": "xys-e3",
+          "source": "xys_ch3",
+          "target": "xys_ch4"
+        },
+        {
+          "id": "xys-e4",
+          "source": "xys_ch4",
+          "target": "xys_ch5"
+        },
+        {
+          "id": "xys-e5",
+          "source": "xys_ch5",
+          "target": "xys_ch6"
+        },
+        {
+          "id": "xys-e6",
+          "source": "xys_ch6",
+          "target": "xys_ch7"
+        },
+        {
+          "id": "xys-e7",
+          "source": "xys_ch7",
+          "target": "xys_ch8"
+        },
+        {
+          "id": "xys-e8",
+          "source": "xys_ch8",
+          "target": "xys_end"
+        }
+      ]
+    }
+  ]
+}

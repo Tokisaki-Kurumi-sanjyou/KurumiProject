@@ -1,0 +1,96 @@
+/* Bottom menu bar matching the Yuzu flowchart theme. */
+
+.MenuY_main {
+  position: absolute;
+  left: 0;
+  top: 1264px;
+  width: 2560px;
+  height: 176px;
+  z-index: 16;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px 48px 20px;
+  background: linear-gradient(180deg, rgba(4, 18, 36, 0) 0%, rgba(4, 18, 36, 0.58) 36%, rgba(4, 18, 36, 0.94) 100%);
+  font-family: "资源圆体", "Microsoft YaHei", sans-serif;
+}
+
+.MenuY_button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 72px;
+  min-width: 0;
+  padding: 0 26px;
+  margin: 0;
+  border: 3px solid #f6fbff;
+  border-radius: 12px;
+  background: #fff8e9;
+  color: #0b2948;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  box-sizing: border-box;
+  box-shadow: 0 4px 0 rgba(1, 8, 18, 0.45);
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.MenuY_button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #fffdf4;
+}
+
+.MenuY_button:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(1, 8, 18, 0.45);
+}
+
+.MenuY_button.is-active {
+  background: #ffd43b;
+  border-color: #f6fbff;
+  color: #0b2948;
+  box-shadow: 0 4px 0 #b78618;
+}
+
+.MenuY_button.is-disabled,
+.MenuY_button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.MenuY_button:focus-visible {
+  outline: 3px solid #ffd43b;
+  outline-offset: 4px;
+}
+
+.MenuY_buttonIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.05em;
+  height: 1.05em;
+  font-size: 24px;
+}
+
+.MenuY_buttonText {
+  font-size: 28px;
+}
+
+.MenuY_fallbackIcon {
+  font-size: 0.9em;
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .MenuY_button {
+    transition: none;
+  }
+}

@@ -1,0 +1,24 @@
+; 张梦柔好感度不变
+changeBg:classroom.jpg -next;
+changeFigure:zmr02.png -next;
+bgm:xiuxian.mp3 -next;
+陈默:不用啦会长，我这没啥大碍的...;
+setTextbox:on -next;
+changeFigure:zmr04.png -next;
+miniAvatar:zmr04.png -next;
+张梦柔:是这样吗？真的不要紧吗？;
+陈默:嗯嗯，没事的。;
+:牙白，我不敢想象我答应了会怎样。一定会被男生千刀万剐的......;
+:而且有一说一，其实疼的那股劲已经过去了，我现在的手也并无什么影响。;
+张梦柔:那好吧...;
+bgm:none -next;
+playEffect:shangkeling.wav -volume=50 -next;
+miniAvatar:none -next;
+:上课铃响了。;
+miniAvatar:zmr02.png -next;
+张梦柔:那个，陈同学，我先走了...;
+她说完就回到了座位...;
+changeFigure:none -next;
+miniAvatar:none -next;
+:果然我还是不擅长跟女生交流啊，我心里嘀咕着。;
+:.......;

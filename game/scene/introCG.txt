@@ -1,0 +1,7 @@
+changeBg:black.png -next;
+:下面是简短的介绍视频，点击继续(只会播放一次)......;
+setTextbox:on -next;
+playVideo:介绍CG.mp4 -skipOff=true -next;
+:点击继续......;
+setTextbox:hide -next;
+;CG end!!

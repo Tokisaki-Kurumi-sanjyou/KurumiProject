@@ -1,0 +1,23 @@
+;扶到跑到边上剧情
+bgm:pkayground.mp3 -next;
+:我将霄云飒扶到跑道外，让她坐在椅子上......;
+setTextbox:on -next;
+陈默:好点了吗？？？;
+changeFigure:xys01.png -next;
+miniAvatar:xys01.png -next;
+霄云飒:回答......好多了！！;
+霄云飒:谢谢你，陈同学！你真是个善良的男生。;
+男同学A:喂....陈默，我有点累了，你能帮我踢一个中锋吗？？随便踢就好，无所谓的。;
+陈默:啊....我这.....;
+changeFigure:xys04.png -next;
+miniAvatar:xys04.png -next;
+霄云飒:没关系的哦，陈同学，你去忙吧，我这个伤歇一会就好了，什么都不会耽误的......;
+miniAvatar:none -next;
+陈默:可是......;
+miniAvatar:xys04.png -next;
+霄云飒:没关系的啦，快去吧......;
+:霄同学都这么说了，我在多管就不太礼貌了.....;
+:我在跟霄同学打过招呼后就向跑到中心的足球场走去......;
+changeFigure: -next;
+bgm:none -next;
+setTextbox:hide -next;

@@ -1,0 +1,89 @@
+{
+  "screen": "flowchart",
+  "variantId": "lumiere",
+  "name": "Lumière · 光之记忆流程图",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "style": "style.scss",
+  "parts": [
+    {
+      "id": "backdrop",
+      "name": "流程图背景",
+      "selector": ".YFlow_screen",
+      "kind": "container",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "header",
+      "name": "顶部栏",
+      "selector": ".YFlow_header",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "brandTitle",
+      "name": "顶部标题文字",
+      "selector": ".YFlow_brandTitle",
+      "kind": "text",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "detailPanel",
+      "name": "左侧信息面板",
+      "selector": ".YFlow_detailPanel",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "mapArea",
+      "name": "流程图区域",
+      "selector": ".YFlow_mapArea",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "canvas",
+      "name": "流程图画布",
+      "selector": ".YFlow_canvas",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "node",
+      "name": "章节节点",
+      "selector": ".YFlow_node",
+      "kind": "container",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "nodeLabel",
+      "name": "节点标题",
+      "selector": ".YFlow_nodeLabel",
+      "kind": "text",
+      "stateHostSelector": ".YFlow_node",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "routeRail",
+      "name": "角色路线栏",
+      "selector": ".YFlow_routeRail",
+      "kind": "container",
+      "allowLayoutEdit": true
+    },
+    {
+      "id": "routeCard",
+      "name": "角色路线卡片",
+      "selector": ".YFlow_routeCard",
+      "kind": "container",
+      "allowLayoutEdit": false
+    },
+    {
+      "id": "routeName",
+      "name": "角色名称",
+      "selector": ".YFlow_routeName",
+      "kind": "text",
+      "stateHostSelector": ".YFlow_routeCard",
+      "allowLayoutEdit": false
+    }
+  ]
+}

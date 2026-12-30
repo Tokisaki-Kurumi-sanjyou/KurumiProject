@@ -1,0 +1,27 @@
+;霄云飒
+setVar:xys=xys+1 -next;
+setVar:Flowchart_Final_Route=3 -next;
+miniAvatar:none -next;
+陈默:那个....我来帮助霄云飒同学编舞吧......;
+changeFigure:xys02.png -right -next;
+miniAvatar:xys02.png -next;
+霄云飒:提问......真的可以吗？陈同学的体力没问题吗？我的工作是很累的。;
+miniAvatar:none -next;
+陈默:没关系，霄同学的忙就是我的忙，我们是一体的。;
+changeFigure:xys03.png -right -next;
+:欸，我好像说错了什么？？;
+changeFigure:jqm02.png -left -next;
+miniAvatar:jqm02.png -next;
+江浅墨:陈同学，好恶心。;
+changeFigure:zmr03.png -next;
+miniAvatar:zmr03.png -next;
+张梦柔:什么....一体什么的，陈默你小子，难道？;
+miniAvatar:none -next;
+陈默:冤枉啊....什么都没发生啊......;
+:正当局势对我而言岌岌可危之时，霄同学开口了：;
+miniAvatar:xys03.png -next;
+霄云飒:同意......我是愿意相信陈同学的，相信你一定能协助好我的工作，你刚才是要表达我们工作的时候意念是一体的吧？我能明白......;
+:这句话救我于水深火热之中，真得感谢霄同学。;
+:就这样，我们小组完成了任务的二次分配。;
+bgm:none -next;
+setTextbox:hide -next;
